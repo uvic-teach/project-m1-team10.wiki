@@ -4,3 +4,4 @@
 5. Patients should be able to hop on an audio call
 6. Patients should be able to hop on virtual support chat and chat with medical professionals
 7. Doctors should be able to give a referral to a different doctor
+8. Patients should be able to schedule an appointment with a referred doctor
