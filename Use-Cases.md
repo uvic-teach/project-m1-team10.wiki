@@ -2,7 +2,7 @@
 
 *we should put the diagram here? or something*
 
-| UC1 | |
+| UC0 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | Patients should be able to sign in their PHN and contact information <br>**history** created mm/dd/yy Name |
 | **Description** | Description |
