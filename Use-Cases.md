@@ -34,5 +34,3 @@
 | **Variations** (optional) | none |
 | **Non-functional** (optional) | none |
 | **Issues** | How will the patient receive the referral form? |
-
-
