@@ -15,7 +15,7 @@
 
 | UC1 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | Patients should be able to sign in using their PHN and contact information <br>**history** created mm/dd/yy Name |
+| **Use Case** | Patients should be able to sign in using their PHN and contact information <br>**history** created 9/23/23 Noah Araki |
 | **Description** | Patient can sign into website using their PHN and contact information |
 | **Actors** | Patients (primary)<br> |
 | **Assumptions** | Patient has a valid PHN and contact information |
