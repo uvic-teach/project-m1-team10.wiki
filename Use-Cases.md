@@ -26,11 +26,21 @@
 
 | UC6 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 6. Doctors_Refer_Patients<br>**history** created 9/22/23 Sydney Macdonald |
+| **Use Case** | 6. Doctors_Refer_Patients<br>**history** created 09/22/23 Sydney Macdonald |
 | **Description** | Doctors should be able to refer patients to another doctor or a specialist |
-| **Actors** | Doctor (primary)<br>Patient |
-| **Assumptions** | none? |
-| **Steps** | 1. Doctor decides to refer patient <br>2. Finds other practitioner or specialist in the system <br>3. Fills out referral form <br>4. Sends to patient |
+| **Actors** | Doctor (primary)<br>Patient<br>Referred practitioner |
+| **Assumptions** | Doctor is signed into system and has access to patients medical and contact information |
+| **Steps** | 1. Doctor decides to refer patient <br>2. Doctor finds other practitioner or specialist in the system <br>3. Doctor fills out referral form <br>4. Doctor sends form to correct location <br>5. Referred practitioner receives the form |
+| **Variations** | **#4** If patient is required to take the form to the referred practitioner, Doctor can print it for or send it to them **or**<br> If Doctor is required to send form to the referred practitioner, they can do so using the system |
+| **Issues** | How will referred practitioner receive form if it is sent through the system? |
+
+| UC7 | |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Use Case** | 7. Patients_Schedule_for_Referral<br>**history** created 09/23/23 Sydney Macdonald |
+| **Description** | Patients should be able to schedule appointments with a referred doctor through the system |
+| **Actors** | Patient (primary)<br>Referred practitioner |
+| **Assumptions** | Patient is logged in with correct PHN and has been successfully referred to another practitioner |
+| **Steps** | 1. Patient locates schedule for referred practitioner on the system<br>2. Patient chooses a date/time and appointment mode that works for them<br>3. Patient reserves date/time in system <br>4. Referred practitioner is notified by system of new appointment |
 | **Variations** (optional) | none |
 | **Non-functional** (optional) | none |
-| **Issues** | How will the patient receive the referral form? |
+| **Issues** | issues |
