@@ -41,6 +41,5 @@
 | **Actors** | Patient (primary)<br>Referred practitioner |
 | **Assumptions** | Patient is logged in with correct PHN and has been successfully referred to another practitioner |
 | **Steps** | 1. Patient locates schedule for referred practitioner on the system<br>2. Patient chooses a date/time and appointment mode that works for them<br>3. Patient reserves date/time in system <br>4. Referred practitioner is notified by system of new appointment |
-| **Variations** (optional) | none |
-| **Non-functional** (optional) | none |
-| **Issues** | issues |
+| **Variations** |  **#4.** If appointment is virtual, system will provide phone number or video call link to referred practitioner and patient as necessary **or** If appointment is in-person system will provide location to patient |
+| **Issues** | How does system notify referred practitioner of appointment? How is patient given appointment details to confirm with or remind them? |
