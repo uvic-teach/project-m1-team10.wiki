@@ -35,6 +35,17 @@
 | **Non-functional** (optional) | none |
 | **Issues** | What would happen if one party didn't hop on the call? |
 
+| UC3 | |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Use Case** | Patients should be able to view notifications sent to them <br>**history** created 9/23/23 Noah Araki |
+| **Description** | Patients are able to view notifications sent to them by doctors or nurses |
+| **Actors** | Patients (primary)<br> |
+| **Assumptions** | Patients are able to sign in to their account and navigate to their notifications |
+| **Steps** | 1. Patient logins into the website through a google browser <br>2. Patient then navigates the website to find the notification bar <br>3. Patient then clicks each individual message to view them  |
+| **Variations** (optional) | none |
+| **Non-functional** (optional) | none |
+| **Issues** | What would a patient do if they didn't have a device to access the website |
+
 | UC6 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | 6. Doctors_Refer_Patients<br>**history** created 09/22/23 Sydney Macdonald |
