@@ -2,11 +2,11 @@
 
 *we should put the diagram here? or something*
 
-| Table 0. Template | |
+| UC1 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | Number. Name<br>**history** created mm/dd/yy Name |
+| **Use Case** | Patients should be able to sign in their PHN and contact information **history** created mm/dd/yy Name |
 | **Description** | Description |
-| **Actors** | Person 1 (primary)<br>Person 2 |
+| **Actors** | Patients (primary)<br>Person 2 |
 | **Assumptions** | assumptions i guess |
 | **Steps** | 1. step 1 <br>2. step 2 <br>3. etc |
 | **Variations** (optional) | none |
