@@ -13,6 +13,17 @@
 | **Non-functional** (optional) | none |
 | **Issues** | issues |
 
+| UC1 | |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Use Case** | Patients should be able to sign in using their PHN and contact information <br>**history** created mm/dd/yy Name |
+| **Description** | Patient can sign into website using their PHN and contact information |
+| **Actors** | Patients (primary)<br> |
+| **Assumptions** | Patient has a valid PHN and contact information |
+| **Steps** | 1. Patient opens a google browser <br>2. Patient goes to the website sign in page <br>3. Patient inputs their PHN and contact information into page |
+| **Variations** (optional) | none |
+| **Non-functional** (optional) | none |
+| **Issues** | How would someone login in if they didn't have a valid PHN |
+
 | UC2 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | 2. Doctors_video-calls_patients<br>**history** created 09/23/23 Oluwatoni David |
