@@ -20,17 +20,6 @@
 
 | UC2 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 2. Doctors_video-calls_patients<br>**history** created 09/23/23 Oluwatoni David |
-| **Description** | Doctors/Nurses should be able to video-call patients |
-| **Actors** | Doctor (primary)<br>Patient |
-| **Assumptions** | Patient with a valid Personal Health Number would have signed into the system and they'd have booked an appointment prior to the video call|
-| **Steps** | 1. Doctor/Nurse gets notified of appointment with patient<br>2.  Doctor/Nurse signs into the system<br>3. Doctor views patient details<br>4. Doctor starts the video call and waits for the patient to join the call|
-| **Variations** (optional) | none |
-| **Non-functional** (optional) | none |
-| **Issues** | What would happen if one party didn't hop on the call? |
-
-| UC3 | |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | 3. Patients should be able to view notifications sent to them <br>**history** created 9/23/23 Noah Araki |
 | **Description** | Patients are able to view notifications sent to them by doctors or nurses |
 | **Actors** | Patients (primary)<br> |
@@ -39,6 +28,17 @@
 | **Variations** (optional) | none |
 | **Non-functional** (optional) | none |
 | **Issues** | What would a patient do if they didn't have a device to access the website |
+
+| UC3 | |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Use Case** | 2. Doctors_video-calls_patients<br>**history** created 09/23/23 Oluwatoni David |
+| **Description** | Doctors/Nurses should be able to video-call patients |
+| **Actors** | Doctor (primary)<br>Patient |
+| **Assumptions** | Patient with a valid Personal Health Number would have signed into the system and they'd have booked an appointment prior to the video call|
+| **Steps** | 1. Doctor/Nurse gets notified of appointment with patient<br>2.  Doctor/Nurse signs into the system<br>3. Doctor views patient details<br>4. Doctor starts the video call and waits for the patient to join the call|
+| **Variations** (optional) | none |
+| **Non-functional** (optional) | none |
+| **Issues** | What would happen if one party didn't hop on the call? |
 
 | UC4 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
