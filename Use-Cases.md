@@ -50,6 +50,21 @@
 | **Non-functional** (optional) | none |
 | **Issues** | What would a patient do if they didn't have a device to access the website |
 
+| UC5 | |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Use Case** | Virtual Support Chat<br>**history** created 09/23/2023 Tyler Le |
+| **Description** | Patients should be able to hop on virtual support chat with medical professionals |
+| **Actors** | Patients (primary) |
+| **Assumptions** | Patient has a valid PHN |
+| **Steps** | 1. Patient log in to the healthcare system's platform<br>2. Navigate to the virtual support chat feature <br>3. Patient reviews the profile and availability of medical professionals <br>4. Patient and medical professionals can exchange messages, question and information <br> 5. Medical professional also can provide medical advice, support to the patients as needed |
+
+| **Variations** (optional) | none |
+
+| **Non-functional** (optional) | none |
+
+| **Issues** | What would patients do if there no medical professionals were available? |
+
+
 | UC6 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | 6. Doctors_Refer_Patients<br>**history** created 09/22/23 Sydney Macdonald |
