@@ -57,9 +57,6 @@
 | **Actors** | Patients (primary) |
 | **Assumptions** | Patient has a valid PHN |
 | **Steps** | 1. Patient log in to the healthcare system's platform<br>2. Navigate to the virtual support chat feature <br>3. Patient reviews the profile and availability of medical professionals <br>4. Patient and medical professionals can exchange messages, question and information <br> 5. Medical professional also can provide medical advice, support |
-
-
-
 | **Variations** (optional) | none |
 | **Non-functional** (optional) | none |
 | **Issues** | What would patients do if there no medical professionals were available? |
