@@ -56,7 +56,7 @@
 | **Description** | Doctors and Nurses should be able to audio call patients |
 | **Actors** | Doctors (primary) <br> Patient |
 | **Assumptions** | The patient has registered using a valid PHN and booked an appointment with a doctor. <be> The patient has provided a phone number or has access to a computer.  |
-| **Steps** | 1. Doctor signs into the system <br> Doctor views the upcoming appointment schedule <br>3. Doctor contacts the patient through their provided contact information <br>4. Patient answers the call |
+| **Steps** | 1. Doctor signs into the system <br>2. Doctor views the upcoming appointment schedule <br>3. Doctor contacts the patient through their provided contact information <br>4. Patient answers the call |
 | **Variations** (optional) | **4.** The patient doesn't answer the call, the doctor should call once more |
 | **Non-functional** (optional) | none |
 | **Issues** | What happens if the provided contact information is incorrect? |
