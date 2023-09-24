@@ -6,20 +6,10 @@
 ![Use Case Diagram with Doctor as Primary Actor](https://github.com/uvic-teach/project-m1-team10/blob/main/Use%20Case%20Diagram/Use%20Case%20Diagram%20Doctor%20Primary%20Actor.drawio.png)
 
 ### Use Case Descriptions
-| UC0 | |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | Patients should be able to sign in their PHN and contact information <br>**history** created mm/dd/yy Name |
-| **Description** | Description |
-| **Actors** | Patients (primary)<br>Person 2 |
-| **Assumptions** | assumptions i guess |
-| **Steps** | 1. step 1 <br>2. step 2 <br>3. etc |
-| **Variations** (optional) | none |
-| **Non-functional** (optional) | none |
-| **Issues** | issues |
 
 | UC1 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | Patients should be able to sign in using their PHN and contact information <br>**history** created 9/23/23 Noah Araki |
+| **Use Case** | 1. Patients should be able to sign in using their PHN and contact information <br>**history** created 9/23/23 Noah Araki |
 | **Description** | Patient can sign into website using their PHN and contact information |
 | **Actors** | Patients (primary)<br> |
 | **Assumptions** | Patient has a valid PHN and contact information |
@@ -41,7 +31,7 @@
 
 | UC3 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | Patients should be able to view notifications sent to them <br>**history** created 9/23/23 Noah Araki |
+| **Use Case** | 3. Patients should be able to view notifications sent to them <br>**history** created 9/23/23 Noah Araki |
 | **Description** | Patients are able to view notifications sent to them by doctors or nurses |
 | **Actors** | Patients (primary)<br> |
 | **Assumptions** | Patients are able to sign in to their account and navigate to their notifications |
@@ -52,7 +42,7 @@
 
 | UC4 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | Audio Calls to Patients <br>**history** created 9/24/23 Saxon Forster |
+| **Use Case** | 4. Audio Calls to Patients <br>**history** created 9/24/23 Saxon Forster |
 | **Description** | Doctors and Nurses should be able to audio call patients |
 | **Actors** | Doctors (primary) <br> Patient |
 | **Assumptions** | The patient has registered using a valid PHN and booked an appointment with a doctor. <be> The patient has provided a phone number or has access to a computer.  |
@@ -63,7 +53,7 @@
 
 | UC5 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | Virtual Support Chat<br>**history** created 09/23/2023 Tyler Le |
+| **Use Case** | 5. Virtual Support Chat<br>**history** created 09/23/2023 Tyler Le |
 | **Description** | Patients should be able to hop on virtual support chat with medical professionals |
 | **Actors** | Patients (primary) |
 | **Assumptions** | Patient has a valid PHN |
