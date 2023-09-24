@@ -1,8 +1,8 @@
-## Milestone 1
+## Milestone 1 Contributions
 
 | Name | Contributions |
 | :---------------- | :--------------------------- |
-| Sydney Macdonald | Helped with brainstorming, wrote textual description of use cases 6 and 7, edited formatting of use case descriptions. |
+| Sydney Macdonald | Helped with brainstorming, wrote textual descriptions of use cases 6 and 7, and edited formatting of use case descriptions. |
 | | |
 | | |
 | | |
