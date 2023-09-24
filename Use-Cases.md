@@ -50,6 +50,17 @@
 | **Non-functional** (optional) | none |
 | **Issues** | What would a patient do if they didn't have a device to access the website |
 
+| UC4 | |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Use Case** | Audio Calls to Patients <br>**history** created 9/24/23 Saxon Forster |
+| **Description** | Doctors and Nurses should be able to audio call patients |
+| **Actors** | Doctors (primary) <be> Patient |
+| **Assumptions** | The patient has registered using a valid PHN and booked an appointment with a doctor. <be> The patient has provided a phone number or has access to a computer.  |
+| **Steps** | 1. Doctor signs into the system, and can view the upcoming appointment <br>2. Doctor contacts the patient through their provided contact information <br>3. Patient answers the call |
+| **Variations** (optional) | **3.** The patient doesn't answer the call, the doctor should call once more |
+| **Non-functional** (optional) | none |
+| **Issues** | What happens if the provided contact information is incorrect? |
+
 | UC5 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | Virtual Support Chat<br>**history** created 09/23/2023 Tyler Le |
