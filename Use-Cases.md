@@ -1,7 +1,11 @@
 # Use Cases for Electronic Health Record System
 
-*we should put the diagram here? or something*
+### Use Case Diagrams
+![Use Case Diagram Doctor Primary Actor drawio](https://github.com/uvic-teach/project-m1-team10/assets/71944561/b3e435d3-73fc-4de5-9572-8367afbf45d4)
 
+![Use Case Diagram Patient Primary Actor drawio](https://github.com/uvic-teach/project-m1-team10/assets/71944561/6605e005-8f6e-4530-9edf-eb548b6ec0bb)
+
+### Use Case Descriptions
 | UC0 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | Patients should be able to sign in their PHN and contact information <br>**history** created mm/dd/yy Name |
