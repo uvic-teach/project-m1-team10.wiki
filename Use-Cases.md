@@ -1,9 +1,9 @@
 # Use Cases for Electronic Health Record System
 
 ### Use Case Diagrams
-![Use Case Diagram Doctor Primary Actor drawio](https://github.com/uvic-teach/project-m1-team10/assets/71944561/b3e435d3-73fc-4de5-9572-8367afbf45d4)
+![Use Case Diagram with Patient as Primary Actor](https://github.com/uvic-teach/project-m1-team10/blob/main/Use%20Case%20Diagram/Use%20Case%20Diagram%20Patient%20Primary%20Actor.drawio.png)
 
-![Use Case Diagram Patient Primary Actor drawio](https://github.com/uvic-teach/project-m1-team10/assets/71944561/6605e005-8f6e-4530-9edf-eb548b6ec0bb)
+![Use Case Diagram with Doctor as Primary Actor](https://github.com/uvic-teach/project-m1-team10/blob/main/Use%20Case%20Diagram/Use%20Case%20Diagram%20Doctor%20Primary%20Actor.drawio.png)
 
 ### Use Case Descriptions
 | UC0 | |
