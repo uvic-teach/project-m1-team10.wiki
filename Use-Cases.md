@@ -16,11 +16,11 @@
 | **Steps** | 1. Patient opens a google browser <br>2. Patient goes to the website sign in page <br>3. Patient inputs their PHN and contact information into page |
 | **Variations** (optional) | none |
 | **Non-functional** (optional) | none |
-| **Issues** | How would someone login in if they didn't have a valid PHN |
+| **Issues** | How would someone login if they didn't have a valid PHN |
 
 | UC2 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 3. Patients should be able to view notifications sent to them <br>**history** created 9/23/23 Noah Araki |
+| **Use Case** | 2. Patients should be able to view notifications sent to them <br>**history** created 9/23/23 Noah Araki |
 | **Description** | Patients are able to view notifications sent to them by doctors or nurses |
 | **Actors** | Patients (primary)<br> |
 | **Assumptions** | Patients are able to sign in to their account and navigate to their notifications |
@@ -31,7 +31,7 @@
 
 | UC3 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 2. Doctors_video-calls_patients<br>**history** created 09/23/23 Oluwatoni David |
+| **Use Case** | 3. Doctors_video-calls_patients<br>**history** created 09/23/23 Oluwatoni David |
 | **Description** | Doctors/Nurses should be able to video-call patients |
 | **Actors** | Doctor (primary)<br>Patient |
 | **Assumptions** | Patient with a valid Personal Health Number would have signed into the system and they'd have booked an appointment prior to the video call|
@@ -54,7 +54,7 @@
 | UC5 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | 5. Virtual Support Chat<br>**history** created 09/23/2023 Tyler Le |
-| **Description** | Patients should be able to hop on virtual support chat with medical professionals |
+| **Description** | Patients should be able to hop on a virtual support chat with medical professionals |
 | **Actors** | Patients (primary) |
 | **Assumptions** | Patient has a valid PHN |
 | **Steps** | 1. Patient log in to the healthcare system's platform<br>2. Navigate to the virtual support chat feature <br>3. Patient reviews the profile and availability of medical professionals <br>4. Patient and medical professionals can exchange messages, question and information <br> 5. Medical professional also can provide medical advice, support |
