@@ -24,7 +24,7 @@
 | **Description** | Patients are able to view notifications sent to them by doctors or nurses |
 | **Actors** | Patients (primary)<br> |
 | **Assumptions** | Patients are able to sign in to their account and navigate to their notifications |
-| **Steps** | 1. Patient logins into the website through a google browser <br>2. Patient then navigates the website to find the notification bar <br>3. Patient then clicks each individual message to view them  |
+| **Steps** | 1. Patient logins into the website through a web browser <br>2. Patient then navigates the website to find the notification bar <br>3. Patient then clicks each individual message to view them  |
 | **Variations** (optional) | none |
 | **Non-functional** (optional) | none |
 | **Issues** | What would a patient do if they didn't have a device to access the website |
