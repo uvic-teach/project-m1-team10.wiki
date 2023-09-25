@@ -13,7 +13,7 @@
 | **Description** | Patient can sign into website using their PHN and contact information |
 | **Actors** | Patients (primary)<br> |
 | **Assumptions** | Patient has a valid PHN and contact information |
-| **Steps** | 1. Patient opens a google browser <br>2. Patient goes to the website sign in page <br>3. Patient inputs their PHN and contact information into page |
+| **Steps** | 1. Patient opens a web browser <br>2. Patient goes to the website sign in page <br>3. Patient inputs their PHN and contact information into page |
 | **Variations** (optional) | none |
 | **Non-functional** (optional) | none |
 | **Issues** | How would someone login if they didn't have a valid PHN |
