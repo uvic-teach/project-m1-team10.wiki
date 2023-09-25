@@ -14,8 +14,7 @@
 | **Actors** | Patients (primary)<br> |
 | **Assumptions** | Patient has a valid PHN and contact information |
 | **Steps** | 1. Patient opens a web browser <br>2. Patient goes to the website sign in page <br>3. Patient inputs their PHN and contact information into page |
-| **Variations** (optional) | none |
-| **Non-functional** (optional) | none |
+| **Variations** | None |
 | **Issues** | How would someone login if they didn't have a valid PHN |
 
 | UC2 | |
@@ -25,8 +24,7 @@
 | **Actors** | Patients (primary)<br> |
 | **Assumptions** | Patients are able to sign in to their account and navigate to their notifications |
 | **Steps** | 1. Patient logins into the website through a web browser <br>2. Patient then navigates the website to find the notification bar <br>3. Patient then clicks each individual message to view them  |
-| **Variations** (optional) | none |
-| **Non-functional** (optional) | none |
+| **Variations** | None |
 | **Issues** | What would a patient do if they didn't have a device to access the website |
 
 | UC3 | |
@@ -36,8 +34,7 @@
 | **Actors** | Doctor (primary)<br>Patient |
 | **Assumptions** | Patient with a valid Personal Health Number would have signed into the system and they'd have booked an appointment prior to the video call|
 | **Steps** | 1. Doctor/Nurse gets notified of appointment with patient<br>2.  Doctor/Nurse signs into the system<br>3. Doctor views patient details<br>4. Doctor starts the video call and waits for the patient to join the call|
-| **Variations** (optional) | none |
-| **Non-functional** (optional) | none |
+| **Variations** | None |
 | **Issues** | What would happen if one party didn't hop on the call? |
 
 | UC4 | |
@@ -47,8 +44,7 @@
 | **Actors** | Doctors (primary) <br> Patient |
 | **Assumptions** | The patient has registered using a valid PHN and booked an appointment with a doctor. <be> The patient has provided a phone number or has access to a computer.  |
 | **Steps** | 1. Doctor signs into the system <br>2. Doctor views the upcoming appointment schedule <br>3. Doctor contacts the patient through their provided contact information <br>4. Patient answers the call |
-| **Variations** (optional) | **4.** The patient doesn't answer the call, the doctor should call once more |
-| **Non-functional** (optional) | none |
+| **Variations** | **4.** The patient doesn't answer the call, the doctor should call once more |
 | **Issues** | What happens if the provided contact information is incorrect? |
 
 | UC5 | |
@@ -58,8 +54,7 @@
 | **Actors** | Patients (primary) |
 | **Assumptions** | Patient has a valid PHN |
 | **Steps** | 1. Patient log in to the healthcare system's platform<br>2. Navigate to the virtual support chat feature <br>3. Patient reviews the profile and availability of medical professionals <br>4. Patient and medical professionals can exchange messages, question and information <br> 5. Medical professional also can provide medical advice, support |
-| **Variations** (optional) | none |
-| **Non-functional** (optional) | none |
+| **Variations** | None |
 | **Issues** | What would patients do if there no medical professionals were available? |
 
 | UC6 | |
