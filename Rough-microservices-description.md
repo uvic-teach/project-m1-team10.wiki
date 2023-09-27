@@ -1,7 +1,8 @@
 # Profile
 * Some kind of list storing valid PHN
-*Able to check against this list to confirm a valid PHN
-*See notifications (some kind of notifications. Health history, upcoming appointments, past appointments, results from past appointments like referrals or prescriptions)
+* Able to check against this list to confirm a valid PHN
+* See notifications (some kind of notifications. Health history, upcoming appointments, past appointments, results from past appointments like referrals or prescriptions)
+
 
 # Appointments
 * Schedule appointments (create update(only doctors???) read delete)
