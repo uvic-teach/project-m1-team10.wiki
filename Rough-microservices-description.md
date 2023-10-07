@@ -6,10 +6,10 @@
 * See notifications (some kind of notifications. Health history, upcoming appointments, past appointments, results from past appointments like referrals or prescriptions)
 
 **Provided APIs**
-* ...
+* health history: given some identifier of a patient, provide the health history of the patient
 
 **Required APIs**
-* ...
+* patient appointments: required the API from appointments to see the upcoming appointments of a patient (so that this can be displayed on the patient profile for the patient to see)
 
 
 ## Appointments
