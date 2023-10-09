@@ -41,10 +41,10 @@ WORK IN PROGRESS FOR MILESTONE 2
 
 
 # Rough use case ideas for microservices
-1. Log in (separate for doctors and patients???)
-2. Patients view notifications
-3. Doctor can refer patients
-4. Patients can schedule appointments
-5. Patients can modify or cancel upcoming appointments
-6. Doctor can view and add to patients profiles (CRUD)
+1. Log in (separate for doctors and patients???) [profile]
+2. Patients view notifications [profile]
+3. Doctor can refer patients [doctors perspective]
+4. Patients can schedule appointments [appointments]
+5. Patients can modify or cancel upcoming appointments [appointments]
+6. Doctor can view and add to patients profiles (CRUD) [doctor perspective]
 
