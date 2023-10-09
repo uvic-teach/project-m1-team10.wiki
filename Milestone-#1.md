@@ -1,6 +1,3 @@
-# Milestone #1
-All work done for Milestone #1 is contained in this wiki page
-
 ## System Description
 
 An electronic health record system (EHR) is a secure and complete record of the health history of individuals. Despite investments of hundreds of millions of dollars, Canada still does not have any provincial or national EHR [[1]](https://thetyee.ca/News/2023/06/01/Canada-Broken-Medical-Records/). Instead, at least 15 separate EHR are commonly used by physicians. However, these systems do not often connect with one another. It is a common occurrence for health care providers to not have access to a patient's previous health history ahead of a visit.
