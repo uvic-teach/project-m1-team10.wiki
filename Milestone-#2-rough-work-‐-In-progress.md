@@ -84,19 +84,19 @@ WORK IN PROGRESS FOR MILESTONE 2
 
 | UC4 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 4. Patients_Schedule_Appointments <br>**history** created 09/23/23 Sydney Macdonald |
+| **Use Case** | 4. Patients_Schedule_Appointments <br>**history** created 09/23/23 Sydney Macdonald updated 10/09/23 |
 | **Description** | Patients should be able to schedule appointments through the system |
-| **Actors** | Patient (primary)<br>Referred practitioner |
-| **Assumptions** | Patient is logged in with correct PHN and has a family doctor or has referred to another practitioner |
-| **Steps** | 1. Patient locates schedule for family doctor or referred practitioner<br>2. Patient chooses a date/time and appointment mode that works for them<br>3. Patient reserves date/time in system <br>4. Specified doctor is notified by system of new appointment |
+| **Actors** | Patient (primary)<br>Medical practitioner |
+| **Assumptions** | Patient is logged in with correct PHN and is actively seeing a doctor or has been referred to another practitioner |
+| **Steps** | 1. Patient locates schedule for doctor or referred practitioner <br>2. Patient chooses a date/time and appointment mode that works for them<br>3. Patient reserves date/time in system <br>4. Specified doctor is notified by system of new appointment |
 | **Variations** |  **#4.** If appointment is virtual, system will provide phone number or video call link to referred practitioner and patient as necessary **or** <br>If appointment is in-person system will provide location to patient |
 | **Issues** | How does system notify doctor of appointment? How is patient given appointment details to confirm with or remind them? |
 
 | UC5 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 5. Appointment_Modification |
+| **Use Case** | 5. Appointment_Modification <br>**history** created 10/09/23 |
 | **Description** | Patients and doctors should be able to modify their appointments |
-| **Actors** | Patient/Doctor (primary) |
+| **Actors** | Patient or Doctor (primary) |
 | **Assumptions** | Patient or doctor is logged into their account and have one or more scheduled appointments |
 | **Steps** | 1. User navigates to appointment section of their profile<br>2. User chooses an appointment from the appointment list to modify<br>3. User then uses interface to either cancel or reschedule an appointment <br>4. Specified doctor is notified by system of new appointment |
 | **Variations** |  **#3.** If doctor is user then upon cancelling an appointment, should provide the patient with an opportunity to choose a new time for the appointment **or** <br>If patient is user then if the patient cancels an appointment, they will have the opportunity to choose a new time using the appointment scheduler interface |
@@ -104,7 +104,7 @@ WORK IN PROGRESS FOR MILESTONE 2
 
 | UC6 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 6. Health_History |
+| **Use Case** | 6. Health_History <br>**history** created 10/09/23 |
 | **Description** | Doctors are able to view the health history of their patients, as well as add entries to this history |
 | **Actors** | Practitioner (primary)<br> Patient |
 | **Assumptions** | The patient in question has a valid PHN which can be used to identify their health history. Doctor has legal access to view the health history of the patient. The doctor is logged into the system with a doctor profile |
