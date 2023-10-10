@@ -74,37 +74,7 @@ WORK IN PROGRESS FOR MILESTONE 2
 
 | UC3 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 3. Doctors_video-calls_patients<br>**history** created 09/23/23 Oluwatoni David |
-| **Description** | Doctors/Nurses should be able to video-call patients |
-| **Actors** | Doctor (primary)<br>Patient |
-| **Assumptions** | Patient with a valid Personal Health Number would have signed into the system and they'd have booked an appointment prior to the video call|
-| **Steps** | 1. Doctor/Nurse gets notified of appointment with patient<br>2.  Doctor/Nurse signs into the system<br>3. Doctor views patient details<br>4. Doctor starts the video call and waits for the patient to join the call|
-| **Variations** | None |
-| **Issues** | What would happen if one party didn't hop on the call? |
-
-| UC4 | |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 4. Audio Calls to Patients <br>**history** created 9/24/23 Saxon Forster |
-| **Description** | Doctors and Nurses should be able to audio call patients |
-| **Actors** | Doctors (primary) <br> Patient |
-| **Assumptions** | The patient has registered using a valid PHN and booked an appointment with a doctor. <be> The patient has provided a phone number or has access to a computer.  |
-| **Steps** | 1. Doctor signs into the system <br>2. Doctor views the upcoming appointment schedule <br>3. Doctor contacts the patient through their provided contact information <br>4. Patient answers the call |
-| **Variations** | **4.** The patient doesn't answer the call, the doctor should call once more |
-| **Issues** | What happens if the provided contact information is incorrect? |
-
-| UC5 | |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 5. Virtual Support Chat<br>**history** created 09/23/2023 Tyler Le |
-| **Description** | Patients should be able to hop on a virtual support chat with medical professionals |
-| **Actors** | Patients (primary) |
-| **Assumptions** | Patient has a valid PHN |
-| **Steps** | 1. Patient log in to the healthcare system's platform<br>2. Navigate to the virtual support chat feature <br>3. Patient reviews the profile and availability of medical professionals <br>4. Patient and medical professionals can exchange messages, question and information <br> 5. Medical professional also can provide medical advice, support |
-| **Variations** | None |
-| **Issues** | What would patients do if there no medical professionals were available? |
-
-| UC6 | |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 6. Doctors_Refer_Patients<br>**history** created 09/22/23 Sydney Macdonald |
+| **Use Case** | 3. Doctors_Refer_Patients<br>**history** created 09/22/23 Sydney Macdonald |
 | **Description** | Doctors should be able to refer patients to another doctor or a specialist |
 | **Actors** | Doctor (primary)<br>Patient<br>Referred practitioner |
 | **Assumptions** | Doctor is signed into system and has access to patients medical and contact information |
@@ -112,13 +82,32 @@ WORK IN PROGRESS FOR MILESTONE 2
 | **Variations** | **#4** If patient is required to take the form to the referred practitioner, Doctor can print it for or send it to them **or**<br> If Doctor is required to send form to the referred practitioner, they can do so using the system |
 | **Issues** | How will referred practitioner receive form if it is sent through the system? |
 
-| UC7 | |
+| UC4 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 7. Patients_Schedule_for_Referral<br>**history** created 09/23/23 Sydney Macdonald |
-| **Description** | Patients should be able to schedule appointments with a referred doctor through the system |
+| **Use Case** | 4. Patients_Schedule_Appointments <br>**history** created 09/23/23 Sydney Macdonald |
+| **Description** | Patients should be able to schedule appointments through the system |
 | **Actors** | Patient (primary)<br>Referred practitioner |
-| **Assumptions** | Patient is logged in with correct PHN and has been successfully referred to another practitioner |
-| **Steps** | 1. Patient locates schedule for referred practitioner on the system<br>2. Patient chooses a date/time and appointment mode that works for them<br>3. Patient reserves date/time in system <br>4. Referred practitioner is notified by system of new appointment |
+| **Assumptions** | Patient is logged in with correct PHN and has a family doctor or has referred to another practitioner |
+| **Steps** | 1. Patient locates schedule for family doctor or referred practitioner<br>2. Patient chooses a date/time and appointment mode that works for them<br>3. Patient reserves date/time in system <br>4. Specified doctor is notified by system of new appointment |
 | **Variations** |  **#4.** If appointment is virtual, system will provide phone number or video call link to referred practitioner and patient as necessary **or** <br>If appointment is in-person system will provide location to patient |
-| **Issues** | How does system notify referred practitioner of appointment? How is patient given appointment details to confirm with or remind them? |
+| **Issues** | How does system notify doctor of appointment? How is patient given appointment details to confirm with or remind them? |
 
+| UC5 | |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Use Case** | 5. Appointment_Modification |
+| **Description** | Patients and doctors should be able to modify their appointments |
+| **Actors** | Patient/Doctor (primary) |
+| **Assumptions** | Patient or doctor is logged into their account and have one or more scheduled appointments |
+| **Steps** | 1. User navigates to appointment section of their profile<br>2. User chooses an appointment from the appointment list to modify<br>3. User then uses interface to either cancel or reschedule an appointment <br>4. Specified doctor is notified by system of new appointment |
+| **Variations** |  **#3.** If doctor is user then upon cancelling an appointment, should provide the patient with an opportunity to choose a new time for the appointment **or** <br>If patient is user then if the patient cancels an appointment, they will have the opportunity to choose a new time using the appointment scheduler interface |
+| **Issues** | How to prevent users cancelling right before appointment? A policy may need to be implemented that only allows users to cancel appointments that are over some amount of hours in the future |
+
+| UC6 | |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Use Case** | 6. Health_History |
+| **Description** | Doctors are able to view the health history of their patients, as well as add entries to this history |
+| **Actors** | Practitioner (primary)<br> Patient |
+| **Assumptions** | The patient in question has a valid PHN which can be used to identify their health history. Doctor has legal access to view the health history of the patient. The doctor is logged into the system with a doctor profile |
+| **Steps** | 1. Doctor chooses a patient who they care for <br>2. Doctor can then see a page showing the health history of this patient<br>3. Doctor can add an entry to the health history including prescriptions and diagnoses <br>4. The new entry is then added to the patients health history as well as a timestamp of when this entry was added |
+| **Variations** |  **#3.** Doctor can choose to close the health history page without adding any entries |
+| **Issues** | How to confirm which doctors have access to which patients health history |
