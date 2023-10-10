@@ -54,7 +54,7 @@ WORK IN PROGRESS FOR MILESTONE 2
 
 | UC1 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 1. Patients should be able to sign in using their PHN and contact information <br>**history** created 9/23/23 Noah Araki |
+| **Use Case** | 1. Sign_In <br>**history** created 9/23/23 Noah Araki |
 | **Description** | Patient can sign into website using their PHN and contact information |
 | **Actors** | Patients (primary)<br> |
 | **Assumptions** | Patient has a valid PHN and contact information |
@@ -64,7 +64,7 @@ WORK IN PROGRESS FOR MILESTONE 2
 
 | UC2 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Use Case** | 2. Patients should be able to view notifications sent to them <br>**history** created 9/23/23 Noah Araki |
+| **Use Case** | 2. View_Notifications <br>**history** created 9/23/23 Noah Araki |
 | **Description** | Patients are able to view notifications sent to them by doctors or nurses |
 | **Actors** | Patients (primary)<br> |
 | **Assumptions** | Patients are able to sign in to their account and navigate to their notifications |
