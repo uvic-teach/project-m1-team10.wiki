@@ -55,10 +55,10 @@ WORK IN PROGRESS FOR MILESTONE 2
 | UC1 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | 1. Sign_In <br>**history** created 9/23/23 Noah Araki |
-| **Description** | Patient can sign into website using their PHN and contact information |
+| **Description** | Patient can sign in or sign up into the website using their PHN and contact information |
 | **Actors** | Patients (primary)<br> |
 | **Assumptions** | Patient has a valid PHN and contact information |
-| **Steps** | 1. Patient opens a web browser <br>2. Patient goes to the website sign in page <br>3. Patient inputs their PHN and contact information into page |
+| **Steps** | 1. Patient opens a web browser <br>2. Patient goes to the website sign in page or login in page <br>3. Patient logins in using there email and password or input their PHN, DOB, contact information and create password into page sign up page to create account  |
 | **Variations** | None |
 | **Issues** | How would someone login if they didn't have a valid PHN |
 
