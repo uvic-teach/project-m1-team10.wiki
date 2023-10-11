@@ -35,7 +35,6 @@ WORK IN PROGRESS FOR MILESTONE 2
 * Are able to refer patients (can see list of all specialists available and then choose one to refer the patient to. (the patient then sees this and is able to schedule another appointment using the appointment scheduler.
 
 **Provided APIs**
-* Which doctors patients have "access" to - should this go under patient profiles? could be more easily stored with the rest of patient medical history maybe
 * Availability per doctor (for appointment scheduling) - this is something that in reality doctors probably wouldn't update themselves, but maybe we ignore that for this project
 
 **Required APIs**
