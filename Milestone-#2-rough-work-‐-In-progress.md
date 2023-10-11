@@ -8,6 +8,7 @@ WORK IN PROGRESS FOR MILESTONE 2
 
 **Provided APIs**
 * health history: given some identifier of a patient, provide the health history of the patient
+* Doctors being visited: given some identifier of a patient, provide list of medical professionals that the patient sees
 
 **Required APIs**
 * patient appointments: required the API from appointments to see the upcoming appointments of a patient (so that this can be displayed on the patient profile for the patient to see). It should return date/time of appointment, attending doctor(s), appointment type (e.g. virtual, in-person)
