@@ -111,3 +111,10 @@ WORK IN PROGRESS FOR MILESTONE 2
 | **Steps** | 1. Doctor chooses a patient who they care for <br>2. Doctor can then see a page showing the health history of this patient<br>3. Doctor can add an entry to the health history including prescriptions and diagnoses <br>4. The new entry is then added to the patients health history as well as a timestamp of when this entry was added |
 | **Variations** |  **#3.** Doctor can choose to close the health history page without adding any entries |
 | **Issues** | How to confirm which doctors have access to which patients health history |
+
+# Allocation View
+| Microservice | Team Members |
+| ------------ | ------------ |
+| Patient Profile | Noah Araki, Tyler Le |
+| Appointments | Saxon Forster, Jack Klobchar |
+| Medical Professional Perspective | Oluwatoni David, Sydney Macdonald |
