@@ -43,7 +43,7 @@
 **PatientProfile** - This provides access to patient medical histories for medical professionals. Gives read and update functionality.
 
 ### Deployment
-*put diagram here*
+![Medical Professional Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment%20Diagrams/Med-Prof-Deployment-Diagram.drawio.png)<br>
 API deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
 
 # Use cases
