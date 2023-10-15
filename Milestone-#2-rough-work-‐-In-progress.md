@@ -42,6 +42,9 @@
 ### Required APIs
 **PatientProfile** - This provides access to patient medical histories for medical professionals. Gives read and update functionality.
 
+### Deployment
+*put diagram here*
+API deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
 
 # Use cases
 (updated from milestone 1)
