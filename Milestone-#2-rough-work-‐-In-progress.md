@@ -1,5 +1,7 @@
+# Whole System Component Diagram
+*should go here*
+
 # Microservices
-WORK IN PROGRESS FOR MILESTONE 2
 
 ## Profile
 * Some kind of list storing valid PHN
@@ -28,29 +30,21 @@ WORK IN PROGRESS FOR MILESTONE 2
 **Required APIs**
 * doctor availability: might need list of doctors and their base availabilities (when their clinics are open). the open booking slots for a doctor would then be their base availability minus the appointments that they have scheduled
 
-## Doctor perspective
+## Medical Professional Perspective
 * Doctors can see their patients profiles (past appointments, prescriptions, diagnoses)
 * Can take notes on a patient and submit this to their profiles (prescribe patients, diagnose patients)
 * Update medical history
 * Are able to refer patients (can see list of all specialists available and then choose one to refer the patient to. (the patient then sees this and is able to schedule another appointment using the appointment scheduler.
 
-**Provided APIs**
-* Availability per doctor (for appointment scheduling) - this is something that in reality doctors probably wouldn't update themselves, but maybe we ignore that for this project
+### Provided APIs
+**DoctorAvailability** - This provides the work schedule per doctor. See API documentation here: https://app.swaggerhub.com/apis/OLUWATONIDAVID45/doctor-perspective/1.0.0
 
-**Required APIs**
-* Patient medical history - read and update
+### Required APIs
+**PatientProfile** - This provides access to patient medical histories for medical professionals. Gives read and update functionality.
 
-
-# Rough use case ideas for microservices
-1. Log in (separate for doctors and patients???) [profile]
-2. Patients view notifications [profile]
-3. Doctor can refer patients [doctors perspective]
-4. Patients can schedule appointments [appointments]
-5. Patients can modify or cancel upcoming appointments [appointments]
-6. Doctor can view and add to patients profiles (CRUD) [doctor perspective]
 
 # Use cases
-(updated from milestone 1. removed use cases for video call, audio call, and live support chat)
+(updated from milestone 1)
 
 | UC1 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -78,9 +72,12 @@ WORK IN PROGRESS FOR MILESTONE 2
 | **Description** | Doctors should be able to refer patients to another doctor or a specialist |
 | **Actors** | Doctor (primary)<br>Patient<br>Referred practitioner |
 | **Assumptions** | Doctor is signed into system and has access to patients medical and contact information |
-| **Steps** | 1. Doctor decides to refer patient <br>2. Doctor finds other practitioner or specialist in the system <br>3. Doctor fills out referral form <br>4. Doctor sends form to correct location <br>5. Referred practitioner receives the form |
+| **Steps** | 1. Doctor decides to refer patient <br>2. Doctor finds other practitioner or specialist in the system <br>3. Doctor fills out referral form <br>4.Form is sent to correct location <br>5. Referred practitioner receives the form |
 | **Variations** | **#4** If patient is required to take the form to the referred practitioner, Doctor can print it for or send it to them **or**<br> If Doctor is required to send form to the referred practitioner, they can do so using the system |
 | **Issues** | How will referred practitioner receive form if it is sent through the system? |
+
+**Sequence Diagram for UC3:**<br>
+![UC3 Sequence Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Sequence-Diagrams/UC3-Sequence-Diagram.drawio.png)
 
 | UC4 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
