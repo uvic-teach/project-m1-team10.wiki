@@ -118,3 +118,13 @@ API deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
 | Patient Profile | Noah Araki, Tyler Le |
 | Appointments | Saxon Forster, Jack Klobchar |
 | Medical Professional Perspective | Oluwatoni David, Sydney Macdonald |
+
+# Contributions
+| Name | Contributions |
+|----- | ------------- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
