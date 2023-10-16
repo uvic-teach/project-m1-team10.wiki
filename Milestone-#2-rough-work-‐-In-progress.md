@@ -1,5 +1,7 @@
-# Whole System Component Diagram
-*should go here*
+# System Component & Connector Diagram
+![System Component Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Component%20Diagrams/System-C%26C-Diagram.drawio.png)
+
+The system is comprised of three microservices: the Patient Profile, Appointments Manager, and Medical Professional Perspective.
 
 # Microservices
 
@@ -31,6 +33,10 @@
 * doctor availability: might need list of doctors and their base availabilities (when their clinics are open). the open booking slots for a doctor would then be their base availability minus the appointments that they have scheduled
 
 ## Medical Professional Perspective
+The Medical Professional Perspective is the view of the system that medical professionals, such as doctors or nurses, would see when they sign in.
+
+![Medical Professional Component Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Component%20Diagrams/Med-Prof-Component-Diagram.drawio.png)
+
 * Doctors can see their patients profiles (past appointments, prescriptions, diagnoses)
 * Can take notes on a patient and submit this to their profiles (prescribe patients, diagnose patients)
 * Update medical history
