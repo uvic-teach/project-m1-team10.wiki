@@ -157,6 +157,5 @@ The Medical Professional API is deployed here: https://project-m1-team10.pages.d
 | Sydney Macdonald | UC3 sequence diagram, system C&C diagram, medical professional component diagram and description, medical professional deployment diagram, medical professional api documentation |
 | Saxon Forster| UC4 Sequence Diagram, Appointment Component Diagram and description, Appointment Deployment Diagram and description, Appointment Swaggerhub API documentation|
 |Tyler Le | UC1 Sequence Diagram, deployed login microservice, worked on component diagram, and API documentation as well as interface. |
-
 | | |
 | | |
