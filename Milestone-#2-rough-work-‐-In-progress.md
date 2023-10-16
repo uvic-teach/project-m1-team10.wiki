@@ -2,7 +2,7 @@
 ![System Component Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Component-Diagrams/System-C%26C-Diagram.drawio.png)
 
 The system is comprised of three microservices: the Patient Profile, Appointments Manager, and Medical Professional Perspective.
-Each microservice is further expanded upon in the following sections along with their own component diagram.
+Each microservice is further expanded upon in the following sections along with their own component diagrams.
 
 
 ## Profile
@@ -33,14 +33,11 @@ Each microservice is further expanded upon in the following sections along with 
 * doctor availability: might need list of doctors and their base availabilities (when their clinics are open). the open booking slots for a doctor would then be their base availability minus the appointments that they have scheduled
 
 ## Medical Professional Perspective
-The Medical Professional Perspective is the view of the system that medical professionals, such as doctors or nurses, would see when they sign in.
+The Medical Professional Perspective is the view of the system that medical professionals, such as doctors or nurses, would see when they sign in. Below is a component diagram illustrating the components that make up this microservice and the interfaces it provides and requires:
 
 ![Medical Professional Component Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Component-Diagrams/Med-Prof-Component-Diagram.drawio.png)
 
-* Doctors can see their patients profiles (past appointments, prescriptions, diagnoses)
-* Can take notes on a patient and submit this to their profiles (prescribe patients, diagnose patients)
-* Update medical history
-* Are able to refer patients (can see list of all specialists available and then choose one to refer the patient to. (the patient then sees this and is able to schedule another appointment using the appointment scheduler.
+This service allows medical professionals to see their profile where they can view notifications, see their patients profiles (including past appointments, prescriptions, diagnoses) through the required PatientProfile API, and also take notes on a patient and submit this to their profiles (such as prescribe medication to patients or diagnose patients) or update their medical history. Doctors are also able to refer patients by filling out a form using the Form Manager. Doctors can also submit the hours they work through the DoctorAvailability API, so that patients can see their availability and book an appointment.
 
 ### Provided APIs
 **DoctorAvailability** - This provides the work schedule per doctor. See API documentation here: https://app.swaggerhub.com/apis/OLUWATONIDAVID45/doctor-perspective/1.0.0
