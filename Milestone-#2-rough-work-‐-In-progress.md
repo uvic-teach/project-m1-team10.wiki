@@ -11,11 +11,11 @@ Each microservice is further expanded upon in the following sections along with 
 * Able to check against this list to confirm a valid PHN
 * See notifications (some kind of notifications. Health history, upcoming appointments, past appointments, results from past appointments like referrals or prescriptions)
 
-**Provided APIs**
+### Provided APIs
 * health history: given some identifier of a patient, provide the health history of the patient
 * Doctors being visited: given some identifier of a patient, provide list of medical professionals that the patient sees
 
-**Required APIs**
+### Required APIs
 * patient appointments: required the API from appointments to see the upcoming appointments of a patient (so that this can be displayed on the patient profile for the patient to see). It should return date/time of appointment, attending doctor(s), appointment type (e.g. virtual, in-person)
 
 
@@ -25,12 +25,12 @@ Each microservice is further expanded upon in the following sections along with 
 * View appointment details
 * Appointment confirmation -> provides or has space to put contact information. You can give phone number if audio call or get zoom link for video call
 
-**Provided APIs**
+### Provided APIs
 * Patient appointment list: given some identifier of a patient, will give back a list of appointments that this patient currently has scheduled. could also provide a history of all appointments of the patient
 * Doctor appointment list: given identifier of a doctor, give back list of appointments doctor currently has scheduled. (would probably be used to then figure out when doctors are available to book) (possibility that this should be moved to doctors perspective? although maybe not because this seems more related to appointments rather than doctors)
 * Appointment database: will store appointments in some kind of database. CRUD functionality will be implemented to be able to create, read, update, and delete appointments. Appointment would be identified by some id, and using this id could be modified.
 
-**Required APIs**
+### Required APIs
 * doctor availability: might need list of doctors and their base availabilities (when their clinics are open). the open booking slots for a doctor would then be their base availability minus the appointments that they have scheduled
 
 ## Medical Professional Perspective
