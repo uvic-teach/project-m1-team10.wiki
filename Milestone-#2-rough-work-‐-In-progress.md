@@ -1,7 +1,8 @@
-# System Component & Connector Diagram
+# Component & Connector View
 ![System Component Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Component%20Diagrams/System-C%26C-Diagram.drawio.png)
 
 The system is comprised of three microservices: the Patient Profile, Appointments Manager, and Medical Professional Perspective.
+Each microservice is further expanded upon in the following sections along with their own component diagram.
 
 # Microservices
 
