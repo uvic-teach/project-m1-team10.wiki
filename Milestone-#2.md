@@ -29,7 +29,7 @@ The Appointment microservice allows both patients and medical professionals to h
 This microservice facilitates appointment management by allowing for appointment scheduling, updates and deletion(limited to medical professionals), and access to view all upcoming and previous appointments. The list of appointments can be searched by patient or by professional, which allows specific patients to only be able to view and schedule appointments with their general practitioner or referred professionals. 
 
 ### Provided APIs
-the following information can be obtained through use of the API
+The following information can be obtained through the use of the API <br>
 **DoctorSchedule** - This provides a list of available appointments for a doctor. <br>
 **PatientSchedule** - This provides a list of available appointments for a patient. <br>
 See API documentation here: https://app.swaggerhub.com/apis/OLUWATONIDAVID45/appointments/1.0.0
