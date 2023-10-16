@@ -44,7 +44,7 @@ This service allows medical professionals to see their profile where they can vi
 
 ### Required APIs
 **PatientProfile** - This provides access to patient medical histories for medical professionals. Gives read and update functionality.
-
+**DoctorSchedule** - This provides the appointments that patients have booked with a particular doctor. Allows doctors to see and update these appointments.
 
 
 # Use cases
