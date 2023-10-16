@@ -4,7 +4,6 @@
 The system is comprised of three microservices: the Patient Profile, Appointments Manager, and Medical Professional Perspective.
 Each microservice is further expanded upon in the following sections along with their own component diagram.
 
-# Microservices
 
 ## Profile
 * Some kind of list storing valid PHN
