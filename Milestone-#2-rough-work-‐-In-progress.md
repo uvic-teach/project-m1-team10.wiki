@@ -19,10 +19,11 @@ Each microservice is further expanded upon in the following sections along with 
 
 
 ## Appointments
-* Schedule appointments (create update(only doctors???) read delete)
-* View when doctors are available (appointment availability)
-* View appointment details
-* Appointment confirmation -> provides or has space to put contact information. You can give phone number if audio call or get zoom link for video call
+The Appointment microservice allows both patients and medical professionals to have access to their relevant appointment information. Below is the component diagram for this microservice, which displays the provided and required interfaces as well as the connections between core functions.
+
+![Appointment Component Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Component-Diagrams/Appointments-ComponentDiagram.drawio.png)
+
+This microservice facilitates appointment management by allowing for appointment scheduling, updates and deletion(limited to medical professionals), and access to view all upcoming and previous appointments. The list of appointments can be searched by patient or by professional, which allows specific patients to only be able to view and schedule appointments with their general practitioner or referred professionals. 
 
 ### Provided APIs
 * Patient appointment list: given some identifier of a patient, will give back a list of appointments that this patient currently has scheduled. could also provide a history of all appointments of the patient
