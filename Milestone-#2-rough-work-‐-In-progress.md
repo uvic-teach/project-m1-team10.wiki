@@ -36,7 +36,7 @@ Each microservice is further expanded upon in the following sections along with 
 ## Medical Professional Perspective
 The Medical Professional Perspective is the view of the system that medical professionals, such as doctors or nurses, would see when they sign in.
 
-![Medical Professional Component Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Component%20Diagrams/Med-Prof-Component-Diagram.drawio.png)
+![Medical Professional Component Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Component-Diagrams/Med-Prof-Component-Diagram.drawio.png)
 
 * Doctors can see their patients profiles (past appointments, prescriptions, diagnoses)
 * Can take notes on a patient and submit this to their profiles (prescribe patients, diagnose patients)
@@ -50,7 +50,8 @@ The Medical Professional Perspective is the view of the system that medical prof
 **PatientProfile** - This provides access to patient medical histories for medical professionals. Gives read and update functionality.
 
 ### Deployment
-![Medical Professional Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment%20Diagrams/Med-Prof-Deployment-Diagram.drawio.png)<br>
+![Medical Professional Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Med-Prof-Deployment-Diagram.drawio.png)
+
 API deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
 
 # Use cases
