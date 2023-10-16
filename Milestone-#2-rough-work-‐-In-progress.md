@@ -128,7 +128,7 @@ This service allows medical professionals to see their profile where they can vi
 
 ### Deployment of Appointment Microservice
 ![Appointment Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Appointments-DeploymentDiagram.drawio.png)
-We built this microservice using the Django framework, which we deployed using Render. <br>
+<br> We built this microservice using the Django framework, which we deployed using Render.
 
 The skeleton microservice can be seen in the following links:
 https://appointment-service.onrender.com/appointments/ <br>
@@ -138,7 +138,7 @@ https://github.com/jack-klob/AppointmentService
 ### Deployment of Medical Professional Microservice
 ![Medical Professional Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Med-Prof-Deployment-Diagram.drawio.png) 
 
-<br> We built this microservice using Next.js and deployed it using Cloudflare Pages.
+We built this microservice using Next.js and deployed it using Cloudflare Pages.
 
 The Medical Professional API is deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
 
