@@ -21,10 +21,6 @@ Each microservice is further expanded upon in the following sections along with 
 * health history: given some identifier of a patient, provide the health history of the patient
 * Doctors being visited: given some identifier of a patient, provide list of medical professionals that the patient sees
 
-### Required APIs
-* patient appointments: required the API from appointments to see the upcoming appointments of a patient (so that this can be displayed on the patient profile for the patient to see). It should return date/time of appointment, attending doctor(s), appointment type (e.g. virtual, in-person)
-
-
 ## Appointments
 The Appointment microservice allows both patients and medical professionals to have access to their relevant appointment information. Below is the component diagram for this microservice, which displays the provided and required interfaces as well as the connections between core functions.
 
@@ -38,11 +34,6 @@ the following information can be obtained through use of the API
 **PatientSchedule** - This provides a list of available appointments for a patient. <br>
 See API documentation here: https://app.swaggerhub.com/apis/OLUWATONIDAVID45/appointments/1.0.0
 
-
-### Required APIs
-**Patient Profile** - This provides access to the patientID, which can be used in appointment management. <br>
-**DoctorAvailability** - This provides the doctors' availability, which allows for accurate appointment schedules.
-
 ## Medical Professional Perspective
 The Medical Professional Perspective is the view of the system that medical professionals, such as doctors or nurses, would see when they sign in. Below is a component diagram illustrating the components that make up this microservice and the interfaces it provides and requires:
 
@@ -52,11 +43,6 @@ This service allows medical professionals to see their profile where they can vi
 
 ### Provided APIs
 **DoctorAvailability** - This provides the work schedule per doctor. See API documentation here: https://app.swaggerhub.com/apis/OLUWATONIDAVID45/doctor-perspective/1.0.0
-
-### Required APIs
-**PatientProfile** - This provides access to patient medical histories for medical professionals. Gives read and update functionality.
-**DoctorSchedule** - This provides the appointments that patients have booked with a particular doctor. Allows doctors to see and update these appointments.
-
 
 # Use cases & Sequence Diagrams
 (updated from milestone 1)
