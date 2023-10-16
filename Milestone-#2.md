@@ -12,14 +12,14 @@ The proposed system is a component of an EHR, which would aim to combine some co
 The system is comprised of three microservices: the Patient Profile, Appointments Manager, and Medical Professional Perspective.
 Each microservice is further expanded upon in the following sections along with their own component diagrams.
 
-## Profile
+## Patient Profile
 * Some kind of list storing valid PHN
 * Able to check against this list to confirm a valid PHN
 * See notifications (some kind of notifications. Health history, upcoming appointments, past appointments, results from past appointments like referrals or prescriptions)
 
 ### Provided APIs
-* health history: given some identifier of a patient, provide the health history of the patient
-* Doctors being visited: given some identifier of a patient, provide list of medical professionals that the patient sees
+**HealthHistory** - Given some identifier of a patient, provide the health history of the patient. <br>
+See API documentation here: https://app.swaggerhub.com/apis/OLUWATONIDAVID45/profile/1.0.0
 
 ## Appointments
 The Appointment microservice allows both patients and medical professionals to have access to their relevant appointment information. Below is the component diagram for this microservice, which displays the provided and required interfaces as well as the connections between core functions.
