@@ -26,12 +26,14 @@ The Appointment microservice allows both patients and medical professionals to h
 This microservice facilitates appointment management by allowing for appointment scheduling, updates and deletion(limited to medical professionals), and access to view all upcoming and previous appointments. The list of appointments can be searched by patient or by professional, which allows specific patients to only be able to view and schedule appointments with their general practitioner or referred professionals. 
 
 ### Provided APIs
-* Patient appointment list: given some identifier of a patient, will give back a list of appointments that this patient currently has scheduled. could also provide a history of all appointments of the patient
-* Doctor appointment list: given identifier of a doctor, give back list of appointments doctor currently has scheduled. (would probably be used to then figure out when doctors are available to book) (possibility that this should be moved to doctors perspective? although maybe not because this seems more related to appointments rather than doctors)
-* Appointment database: will store appointments in some kind of database. CRUD functionality will be implemented to be able to create, read, update, and delete appointments. Appointment would be identified by some id, and using this id could be modified.
+**DoctorSchedule** This provides a list of available appointments for a doctor.
+**PatientSchedule** This provides a list of available appointments for a patient.
+See API documentation here: https://app.swaggerhub.com/apis/OLUWATONIDAVID45/appointments/1.0.0
+
 
 ### Required APIs
-* doctor availability: might need list of doctors and their base availabilities (when their clinics are open). the open booking slots for a doctor would then be their base availability minus the appointments that they have scheduled
+**Patient Profile** This provides access to the patientID, which can be used in appointment management.
+**DoctorAvailability** This provides the doctors' availability, which allows for accurate appointment schedules.
 
 ## Medical Professional Perspective
 The Medical Professional Perspective is the view of the system that medical professionals, such as doctors or nurses, would see when they sign in. Below is a component diagram illustrating the components that make up this microservice and the interfaces it provides and requires:
