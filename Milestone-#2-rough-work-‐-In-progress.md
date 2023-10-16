@@ -130,7 +130,7 @@ This service allows medical professionals to see their profile where they can vi
 ![Appointment Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Appointments-DeploymentDiagram.drawio.png)
 <br> We built this microservice with the Django framework, using Postgres for our database, which we deployed using Render.
 
-The skeleton microservice can be seen in the following links:
+The skeleton microservice can be seen in the following links: <br>
 https://appointment-service.onrender.com/appointments/ <br>
 https://github.com/jack-klob/AppointmentService
 
