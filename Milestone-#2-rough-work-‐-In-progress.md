@@ -123,7 +123,7 @@ This service allows medical professionals to see their profile where they can vi
 | **Issues** | How to prevent users cancelling right before appointment? A policy may need to be implemented that only allows users to cancel appointments that are over some amount of hours in the future |
 
 **Sequence Diagram for UC5:**<br>
-![UC5 Sequence Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Sequence-Diagrams/UC5-Sequence-Diagram.png)
+![UC5 Sequence Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Sequence-Diagrams/UC%205%20Sequence%20Diagram.png)
 
 | UC6 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
