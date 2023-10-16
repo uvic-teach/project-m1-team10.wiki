@@ -22,6 +22,8 @@ Patients can see notifications, Health history, upcoming appointments, past appo
 ### Provided APIs
 **HealthHistory** - Given some identifier of a patient, provide the health history of the patient. <br>
 See API documentation here: https://app.swaggerhub.com/apis/OLUWATONIDAVID45/profile/1.0.0
+<br>
+note. the link may require an account with access to the api. The documentation can alternatively be viewed by opening [this html](https://github.com/uvic-teach/project-m1-team10/blob/c4f704fa16a79744136db55aebed100b7bf30a17/Milestone-2/SwaggerHub%20HTML%20Pages/profile-api-docs.html) file in a browser
 
 ## Appointments
 The Appointment microservice allows both patients and medical professionals to have access to their relevant appointment information. Below is the component diagram for this microservice, which displays the provided and required interfaces as well as the connections between core functions.
@@ -32,9 +34,10 @@ This microservice facilitates appointment management by allowing for appointment
 
 ### Provided APIs
 The following information can be obtained through the use of the API <br>
-**DoctorSchedule** - This provides a list of available appointments for a doctor. <br>
-**PatientSchedule** - This provides a list of available appointments for a patient. <br>
-See API documentation here: https://app.swaggerhub.com/apis/OLUWATONIDAVID45/appointments/1.0.0
+**Appointments management** - Create/Read/Update/Delete current appointments <br>
+**Appointment filtering** - Filter appointments by doctor or patient id's <br>
+**Doctor availability** - Provide upcoming availabilities for a certain doctor <br>
+See API documentation here: https://appointment-service.onrender.com/swagger/
 
 ## Medical Professional Perspective
 The Medical Professional Perspective is the view of the system that medical professionals, such as doctors or nurses, would see when they sign in. Below is a component diagram illustrating the components that make up this microservice and the interfaces it provides and requires:
@@ -45,6 +48,8 @@ This service allows medical professionals to see their profile where they can vi
 
 ### Provided APIs
 **DoctorAvailability** - This provides the work schedule per doctor. See API documentation here: https://app.swaggerhub.com/apis/OLUWATONIDAVID45/doctor-perspective/1.0.0
+<br>
+note. the link may require an account with access to the api. The documentation can alternatively be viewed by opening [this html](https://github.com/uvic-teach/project-m1-team10/blob/c4f704fa16a79744136db55aebed100b7bf30a17/Milestone-2/SwaggerHub%20HTML%20Pages/medical-professional-api-docs.html) file in a browser
 
 # Use cases & Sequence Diagrams
 (updated from milestone 1)
