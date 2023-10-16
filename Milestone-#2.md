@@ -37,7 +37,7 @@ The following information can be obtained through the use of the API <br>
 **Appointments management** - Create/Read/Update/Delete current appointments <br>
 **Appointment filtering** - Filter appointments by doctor or patient id's <br>
 **Doctor availability** - Provide upcoming availabilities for a certain doctor <br>
-See API documentation here: https://appointment-service.onrender.com/swagger/
+See API documentation here: https://appointment-service.onrender.com/swagger/ <br>
 url for appointment endpoint here: https://appointment-service.onrender.com/appointments/
 
 ## Medical Professional Perspective
