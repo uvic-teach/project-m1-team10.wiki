@@ -13,9 +13,11 @@ The system is comprised of three microservices: the Patient Profile, Appointment
 Each microservice is further expanded upon in the following sections along with their own component diagrams.
 
 ## Patient Profile
-* Some kind of list storing valid PHN
-* Able to check against this list to confirm a valid PHN
-* See notifications (some kind of notifications. Health history, upcoming appointments, past appointments, results from past appointments like referrals or prescriptions)
+The Patient Profile service handles patient registration and logins, and allows patients to see their health history and notifications. Below is the component diagram for this microservice, which displays the connections between core functions.
+
+![Patient Profile Component Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Component-Diagrams/LogInProfileComponentDiagramMicroservice.png)
+
+Patients can see notifications, Health history, upcoming appointments, past appointments, and results from past appointments like referrals or prescriptions.
 
 ### Provided APIs
 **HealthHistory** - Given some identifier of a patient, provide the health history of the patient. <br>
@@ -159,8 +161,8 @@ The Medical Professional API is deployed here: https://project-m1-team10.pages.d
 | Name | Contributions |
 |----- | ------------- |
 | Jack Klobchar|UC5 sequence diagram, wrote and deployed appointment microservice. Update use cases and system description from milestone #1 |
-| Sydney Macdonald | UC3 sequence diagram, system C&C diagram, medical professional component diagram and description, medical professional deployment diagram, medical professional api documentation |
+| Sydney Macdonald | UC3 sequence diagram, system C&C diagram, medical professional component diagram and description, medical professional deployment diagram, medical professional api documentation, edit profile api documentation and add description to wiki |
 | Saxon Forster| UC4 Sequence Diagram, Appointment Component Diagram and description, Appointment Deployment Diagram and description, Appointment Swaggerhub API documentation|
 |Tyler Le | UC1 Sequence Diagram, deployed login microservice, worked on component diagram, and API documentation as well as interface. |
 | Oluwatoni David | UC6 Sequence diagram, helped write and deploy medical professional microservice, helped setup SwaggerHub project and write medical professional api documentation|
-| | |
+|  |  |
