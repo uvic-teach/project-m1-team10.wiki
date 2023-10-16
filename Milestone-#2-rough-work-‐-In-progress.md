@@ -69,6 +69,10 @@ This service allows medical professionals to see their profile where they can vi
 | **Variations** | None |
 | **Issues** | How would someone login if they didn't have a valid PHN |
 
+**Sequence Diagram for UC1:**<br>
+![UC1 Sequence Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Sequence-Diagrams/UC%201%20Sequence%20Diagram.png)
+
+
 | UC2 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | 2. View_Notifications <br>**history** created 9/23/23 Noah Araki |
@@ -78,6 +82,9 @@ This service allows medical professionals to see their profile where they can vi
 | **Steps** | 1. Patient logins into the website through a web browser <br>2. Patient then navigates the website to find the notification bar <br>3. Patient then clicks each individual message to view them  |
 | **Variations** | None |
 | **Issues** | What would a patient do if they didn't have a device to access the website |
+
+**Sequence Diagram for UC2:**<br>
+![UC2 Sequence Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Sequence-Diagrams/UC%202%20Sequence%20Diagram.png)
 
 | UC3 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -102,6 +109,9 @@ This service allows medical professionals to see their profile where they can vi
 | **Variations** |  **#4.** If appointment is virtual, system will provide phone number or video call link to referred practitioner and patient as necessary **or** <br>If appointment is in-person system will provide location to patient |
 | **Issues** | How does system notify doctor of appointment? How is patient given appointment details to confirm with or remind them? |
 
+**Sequence Diagram for UC4:**<br>
+![UC4 Sequence Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Sequence-Diagrams/UC4-SequenceDiagram.drawio.png)
+
 | UC5 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | 5. Appointment_Modification <br>**history** created 10/09/23 |
@@ -112,6 +122,9 @@ This service allows medical professionals to see their profile where they can vi
 | **Variations** |  **#3.** If doctor is user then upon cancelling an appointment, should provide the patient with an opportunity to choose a new time for the appointment **or** <br>If patient is user then if the patient cancels an appointment, they will have the opportunity to choose a new time using the appointment scheduler interface |
 | **Issues** | How to prevent users cancelling right before appointment? A policy may need to be implemented that only allows users to cancel appointments that are over some amount of hours in the future |
 
+**Sequence Diagram for UC5:**<br>
+![UC5 Sequence Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Sequence-Diagrams/UC5-Sequence-Diagram.png)
+
 | UC6 | |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Use Case** | 6. Health_History <br>**history** created 10/09/23 |
@@ -121,6 +134,10 @@ This service allows medical professionals to see their profile where they can vi
 | **Steps** | 1. Doctor chooses a patient who they care for <br>2. Doctor can then see a page showing the health history of this patient<br>3. Doctor can add an entry to the health history including prescriptions and diagnoses <br>4. The new entry is then added to the patients health history as well as a timestamp of when this entry was added |
 | **Variations** |  **#3.** Doctor can choose to close the health history page without adding any entries |
 | **Issues** | How to confirm which doctors have access to which patients health history |
+
+**Sequence Diagram for UC6:**<br>
+![UC6 Sequence Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Sequence-Diagrams/UC6%20Sequence%20Diagram.png)
+
 
 # Allocation View
 
