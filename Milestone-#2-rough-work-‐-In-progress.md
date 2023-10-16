@@ -48,10 +48,7 @@ The Medical Professional Perspective is the view of the system that medical prof
 ### Required APIs
 **PatientProfile** - This provides access to patient medical histories for medical professionals. Gives read and update functionality.
 
-### Deployment
-![Medical Professional Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Med-Prof-Deployment-Diagram.drawio.png)
 
-API deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
 
 # Use cases
 (updated from milestone 1)
@@ -120,6 +117,16 @@ API deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
 | **Issues** | How to confirm which doctors have access to which patients health history |
 
 # Allocation View
+
+### Deployment of Medical Professional Microservice
+
+### Deployment of Medical Professional Microservice
+![Medical Professional Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Med-Prof-Deployment-Diagram.drawio.png)
+
+We built this microservice using Next.js and deployed it using Cloudflare Pages
+
+API deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
+
 | Microservice | Team Members |
 | ------------ | ------------ |
 | Patient Profile | Noah Araki, Tyler Le |
