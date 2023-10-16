@@ -132,7 +132,7 @@ This service allows medical professionals to see their profile where they can vi
 # Allocation View
 
 ### Deployment of Profile Microservice
-![Patient Profile Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Microservice_Deployment_Diagram_LogIn.png)
+![Patient Profile Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Profile-Deployment-Diagram.drawio.png)
 
 ### Deployment of Appointment Microservice
 ![Appointment Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Appointments-DeploymentDiagram.drawio.png)
