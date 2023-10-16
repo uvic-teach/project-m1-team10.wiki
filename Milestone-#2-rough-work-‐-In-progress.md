@@ -115,7 +115,9 @@ This service allows medical professionals to see their profile where they can vi
 
 # Allocation View
 
-### Deployment of Medical Professional Microservice
+### Deployment of Profile Microservice
+
+### Deployment of Appointment Microservice
 
 ### Deployment of Medical Professional Microservice
 ![Medical Professional Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Med-Prof-Deployment-Diagram.drawio.png)
@@ -123,6 +125,8 @@ This service allows medical professionals to see their profile where they can vi
 We built this microservice using Next.js and deployed it using Cloudflare Pages
 
 API deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
+
+### Team Responsibility
 
 | Microservice | Team Members |
 | ------------ | ------------ |
