@@ -56,7 +56,7 @@ This service allows medical professionals to see their profile where they can vi
 **DoctorSchedule** - This provides the appointments that patients have booked with a particular doctor. Allows doctors to see and update these appointments.
 
 
-# Use cases
+# Use cases & Sequence Diagrams
 (updated from milestone 1)
 
 | UC1 | |
