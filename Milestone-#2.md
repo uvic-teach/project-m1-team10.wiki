@@ -140,6 +140,7 @@ This service allows medical professionals to see their profile where they can vi
 
 The skeleton microservice can be seen in the following links: <br>
 https://appointment-service.onrender.com/appointments/ <br>
+https://appointment-service.onrender.com/swagger/ <br>
 https://github.com/jack-klob/AppointmentService
 
 
