@@ -136,9 +136,9 @@ https://github.com/jack-klob/AppointmentService
 
 
 ### Deployment of Medical Professional Microservice
-![Medical Professional Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Med-Prof-Deployment-Diagram.drawio.png) <br>
+![Medical Professional Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Med-Prof-Deployment-Diagram.drawio.png) 
 
-We built this microservice using Next.js and deployed it using Cloudflare Pages.
+<br> We built this microservice using Next.js and deployed it using Cloudflare Pages.
 
 The Medical Professional API is deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
 
