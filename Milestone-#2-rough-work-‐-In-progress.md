@@ -122,9 +122,9 @@ This service allows medical professionals to see their profile where they can vi
 ### Deployment of Medical Professional Microservice
 ![Medical Professional Deployment Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Deployment-Diagrams/Med-Prof-Deployment-Diagram.drawio.png)
 
-We built this microservice using Next.js and deployed it using Cloudflare Pages
+We built this microservice using Next.js and deployed it using Cloudflare Pages.
 
-API deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
+The Medical Professional API is deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
 
 ### Team Responsibility
 
@@ -138,7 +138,7 @@ API deployed here: https://project-m1-team10.pages.dev/api/doctoravailability/2
 | Name | Contributions |
 |----- | ------------- |
 | Jack Klobchar|UC5 sequence diagram, wrote and deployed appointment microservice |
-| | |
+| Sydney Macdonald | UC3 sequence diagram, system C&C diagram, medical professional component diagram and description, medical professional deployment diagram, medical professional api documentation |
 | | |
 | | |
 | | |
