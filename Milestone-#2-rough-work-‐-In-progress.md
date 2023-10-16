@@ -32,8 +32,8 @@ See API documentation here: https://app.swaggerhub.com/apis/OLUWATONIDAVID45/app
 
 
 ### Required APIs
-**Patient Profile** This provides access to the patientID, which can be used in appointment management.
-**DoctorAvailability** This provides the doctors' availability, which allows for accurate appointment schedules.
+**Patient Profile** - This provides access to the patientID, which can be used in appointment management.
+**DoctorAvailability** - This provides the doctors' availability, which allows for accurate appointment schedules.
 
 ## Medical Professional Perspective
 The Medical Professional Perspective is the view of the system that medical professionals, such as doctors or nurses, would see when they sign in. Below is a component diagram illustrating the components that make up this microservice and the interfaces it provides and requires:
