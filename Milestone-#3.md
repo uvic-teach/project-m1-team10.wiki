@@ -4,6 +4,9 @@
 *** will need to do some ui
 
 ## Architecture Tactics - Availability
+* Pinging/Echo - Profile Microservice
+* Removal from service - Restarting entire service every night -> Appointments Microservice
+* Sanity Checking - Explicit typing in TS Medical Professional Microservice
 
 ## Design Patterns
 
@@ -14,10 +17,3 @@
 ## Architecture Tactics
 
 ## Contributions
-
-
-
-### Availability Tactics
-* Pinging/Echo - Profile Microservice
-* Removal from service - Restarting entire service every night -> Appointments Microservice
-* Sanity Checking - Explicit typing in TS Medical Professional Microservice
