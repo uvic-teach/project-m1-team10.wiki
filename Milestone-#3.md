@@ -1,4 +1,21 @@
-### Architecture Tactics
+## Incremental Construction
+
+*** need to figure out which parts of the system will be completed by the end of this sprint
+*** will need to do some ui
+
+## Architecture Tactics - Availability
+
+## Design Patterns
+
+## State Models
+
+## Activity Mode
+
+## Architecture Tactics
+
+## Contributions
+
+
 
 ### Availability Tactics
 * Pinging/Echo - Profile Microservice
