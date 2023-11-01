@@ -56,7 +56,6 @@ The decorator pattern is implemented in Django so that normal Python functions c
 
 ## Contributions
 
-# Contributions
 | Name | Contributions |
 |----- | ------------- |
 | Jack Klobchar| Design pattern for appointment microservice |
