@@ -22,6 +22,9 @@ To test this quality attribute, we will perform two types of tests: we will call
 
 This section describes one design pattern that manifests in the design of each of the three microservices.
 
+### LogIn microservice - Decorator pattern
+
+
 ### Appointment microservice - Decorator pattern
 
 The appointment microservice was written using the Django web framework and Python. Django uses an architectural pattern of models and views. Models are essentially database tables and views are ways to filter the database entries by some specific criteria. There are many different ways to define API endpoints in Django, but one method involves the use of the decorator design pattern. Specifically, the decorator “api_view”. The decorator can also take a list of HTTP methods to be accepted by the endpoint. An example of using this decorator is shown below. 
