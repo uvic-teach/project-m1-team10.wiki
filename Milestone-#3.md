@@ -4,9 +4,15 @@
 *** will need to do some ui
 
 ## Architecture Tactics - Availability
-* Pinging/Echo - Profile Microservice
-* Removal from service - Restarting entire service every night -> Appointments Microservice
-* Sanity Checking - Explicit typing in TS Medical Professional Microservice
+### Availability Checklist
+*the checklist should go here*
+
+### Pinging/Echo - Profile Microservice
+### Removal from service - Restarting entire service every night -> Appointments Microservice
+### Sanity Checking - Explicit typing in TS Medical Professional Microservice
+The sanity checking availability tactic is manifested in the design of the Medical Professional Service through the language it is implemented in. This service is implemented in Typescript, which enforces types. This acts as a sanity check by forcing incoming and outgoing data to and from the service to be of a certain type, which allows us to be sure this data is valid and will not cause an error.
+
+To test this quality attribute, we will perform two types of tests: we will call the API provided by this service with data of the correct type and with data of a wrong type. In the first case, there should be no errors thrown; in the second case, there should be an incorrect type error thrown.
 
 ## Design Patterns
 
@@ -51,8 +57,6 @@ The decorator pattern is implemented in Django so that normal Python functions c
 ## State Models
 
 ## Activity Model
-
-## Architecture Tactics
 
 ## Contributions
 
