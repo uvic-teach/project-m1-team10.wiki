@@ -50,7 +50,7 @@ The decorator pattern is implemented in Django so that normal Python functions c
 
 ## State Models
 
-## Activity Mode
+## Activity Model
 
 ## Architecture Tactics
 
