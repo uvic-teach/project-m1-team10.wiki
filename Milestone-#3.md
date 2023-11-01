@@ -8,6 +8,10 @@
 *the checklist should go here*
 
 ### Pinging/Echo - Profile Microservice
+The Pinging/Echo tactic is demonstrated in the Profile Microservice through the service being up and running. The service will be up and running on AWS but we will have another service called Uptime Robot that will monitor the uptime and availability of the API. This service will periodically send requests to are API. If the API does not respond to the requests Uptime robot will assume the API is down and notify the manager of the Api that it is down.
+
+This quality attribute will be tested by deploying the API to be up and running and then assigning Uptime Robot, the monitoring service, to track the uptime and availability of the API.
+
 ### Removal from service - Restarting entire service every night -> Appointments Microservice
 ### Sanity Checking - Explicit typing in TS Medical Professional Microservice
 The sanity checking availability tactic is manifested in the design of the Medical Professional Service through the language it is implemented in. This service is implemented in Typescript, which enforces types. This acts as a sanity check by forcing incoming and outgoing data to and from the service to be of a certain type, which allows us to be sure this data is valid and will not cause an error.
