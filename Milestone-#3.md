@@ -55,3 +55,13 @@ The decorator pattern is implemented in Django so that normal Python functions c
 ## Architecture Tactics
 
 ## Contributions
+
+# Contributions
+| Name | Contributions |
+|----- | ------------- |
+| Jack Klobchar| Design pattern for appointment microservice |
+| Sydney Macdonald | |
+| Saxon Forster| |
+|Tyler Le |  |
+| Oluwatoni David | |
+| Noah araki |  |
