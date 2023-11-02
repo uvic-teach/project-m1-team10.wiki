@@ -1,15 +1,15 @@
 ## Incremental Construction
 
 *** need to figure out which parts of the system will be completed by the end of this sprint
-## System Goals
+### System Goals
 * will need to do some ui
 * have all APIs connected
 
-## Profile Microservice Goals
+### Profile Microservice Goals
 
-## Appointments Microservice Goals
+### Appointments Microservice Goals
 
-## Medical Professional Microservice Goals
+### Medical Professional Microservice Goals
 * Submit/update working hours & availability to Medical Profession Microservice
 * Reading/Updating Patient Health History
 
