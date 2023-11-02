@@ -4,6 +4,8 @@
 *** will need to do some ui
 
 ## Architecture Tactics - Availability
+This section describes one architecture tactic that manifests in each of the three microservices to address the quality attribute of availability.
+
 ### Availability Checklist
 *the checklist should go here*
 
@@ -13,8 +15,9 @@ The Pinging/Echo tactic is demonstrated in the Profile Microservice through the 
 This quality attribute will be tested by deploying the API to be up and running and then assigning Uptime Robot, the monitoring service, to track the uptime and availability of the API.
 
 ### Removal from service - Restarting entire service every night -> Appointments Microservice
-### Sanity Checking - Explicit typing in TS Medical Professional Microservice
-The sanity checking availability tactic is manifested in the design of the Medical Professional Service through the language it is implemented in. This service is implemented in Typescript, which enforces types. This acts as a sanity check by forcing incoming and outgoing data to and from the service to be of a certain type, which allows us to be sure this data is valid and will not cause an error.
+
+### Sanity Checking - Medical Professional Microservice
+The Sanity Checking availability tactic is manifested in the design of the Medical Professional Service through explicit typing in the language it is implemented in. This service is implemented in Typescript, which enforces types. This acts as a sanity check by forcing incoming and outgoing data to and from the service to be of a certain type, which allows us to be sure this data is valid and will not cause an error.
 
 To test this quality attribute, we will perform two types of tests: we will call the API provided by this service with data of the correct type and with data of a wrong type. In the first case, there should be no errors thrown; in the second case, there should be an incorrect type error thrown.
 
