@@ -1,7 +1,17 @@
 ## Incremental Construction
 
 *** need to figure out which parts of the system will be completed by the end of this sprint
-*** will need to do some ui
+## System Goals
+* will need to do some ui
+* have all APIs connected
+
+## Profile Microservice Goals
+
+## Appointments Microservice Goals
+
+## Medical Professional Microservice Goals
+* Submit/update working hours & availability to Medical Profession Microservice
+* Reading/Updating Patient Health History
 
 ## Architecture Tactics - Availability
 This section describes one architecture tactic that manifests in each of the three microservices to address the quality attribute of availability.
@@ -25,7 +35,7 @@ To test this quality attribute, we will perform two types of tests: we will call
 
 This section describes one design pattern that manifests in the design of each of the three microservices.
 
-### LogIn microservice - Decorator pattern
+### Profile microservice - Decorator pattern
 
 
 ### Appointment microservice - Decorator pattern
@@ -57,9 +67,6 @@ def permission_classes(permission_classes):
 As seen in the code, the decorator essentially wraps an existing function to extend its functionality. In this example, when the decorator function is called, it adds permission classes to the decorated function, and then calls the decorated function. 
 
 The decorator pattern is implemented in Django so that normal Python functions can be marked as Django “API views” to handle HTTP requests, and so that common functionality can be added to these functions without code repetition. 
-
-### Profile microservice - .......
-.....
 
 ### Doctor microservice - ........
 .....
