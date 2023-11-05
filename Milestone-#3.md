@@ -68,7 +68,7 @@ As seen in the code, the decorator essentially wraps an existing function to ext
 
 The decorator pattern is implemented in Django so that normal Python functions can be marked as Django “API views” to handle HTTP requests, and so that common functionality can be added to these functions without code repetition. 
 
-### Doctor microservice - ........
+### Doctor microservice - Singleton Pattern
 .....
 
 ## State Models
