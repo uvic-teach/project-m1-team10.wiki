@@ -18,6 +18,13 @@ This section describes one architecture tactic that manifests in each of the thr
 
 ### Availability Checklist
 *the checklist should go here*
+* allocation of responsibility
+* coordination model
+* data model
+* mapping among elements
+* resource management
+* binding time
+* choices of technology
 
 ### Pinging/Echo - Profile Microservice
 The Pinging/Echo tactic is demonstrated in the Profile Microservice through the service being up and running. The service will be up and running on AWS but we will have another service called Uptime Robot that will monitor the uptime and availability of the API. This service will periodically send requests to are API. If the API does not respond to the requests Uptime robot will assume the API is down and notify the manager of the Api that it is down.
