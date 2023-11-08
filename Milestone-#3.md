@@ -78,7 +78,28 @@ As seen in the code, the decorator essentially wraps an existing function to ext
 The decorator pattern is implemented in Django so that normal Python functions can be marked as Django “API views” to handle HTTP requests, and so that common functionality can be added to these functions without code repetition. 
 
 ### Doctor microservice - Singleton Pattern
-.....
+The Doctor microservice was built using Next.js. We leveraged an ORM service called Prisma to make calls to the database connected to the microservice. The singleton pattern is manifested in our design when we declare the Prisma client. We made this decision so one instance of the Prisma client would be global and used throughout the entire microservice. In the code snippet below, we restrict the instantiation of the Prisma client and ensure only one instance of the client exists. 
+
+```typescript
+import { PrismaClient } from '@prisma/client'
+
+const prismaClientSingleton = () => {
+  return new PrismaClient()
+}
+
+type PrismaClientSingleton = ReturnType<typeof prismaClientSingleton>
+
+const globalForPrisma = globalThis as unknown as {
+  prisma: PrismaClientSingleton | undefined
+}
+
+const prisma = globalForPrisma.prisma ?? prismaClientSingleton()
+
+export default prisma
+
+if (process.env.NODE_ENV !== 'production') globalForPrisma.prisma = prisma
+```
+
 
 ## State Models
 ### Profile Microservice
