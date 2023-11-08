@@ -6,6 +6,8 @@
 * have all APIs connected
 
 ### Profile Microservice Goals
+* Login portal for users
+* Provide some information about their upcoming appointments/events
 
 ### Appointments Microservice Goals
 
