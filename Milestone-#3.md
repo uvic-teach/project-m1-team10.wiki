@@ -105,6 +105,7 @@ if (process.env.NODE_ENV !== 'production') globalForPrisma.prisma = prisma
 ### Profile Microservice
 
 ### Appointments Microservice
+![Appointment State Machine Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-3/State-Machine-Diagrams/Appointment-State-Machine.drawio.png)
 
 ### Medical Professional Microservice
 ![Medical Professional State Machine Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-3/State-Machine-Diagrams/Med-Prof-State-Machine.drawio.png)
