@@ -129,4 +129,4 @@ This state model of the Medical Professional Microservice shows that the microse
 | Saxon Forster| |
 |Tyler Le | Design pattern for the profile microservice |
 | Oluwatoni David | |
-| Noah araki |  |
+| Noah Araki | Availability Tactic for profile microservice and state machine diagram and textual description  |
