@@ -107,6 +107,8 @@ if (process.env.NODE_ENV !== 'production') globalForPrisma.prisma = prisma
 ### Profile Microservice
 ![Profile State Machine Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-3/State-Machine-Diagrams/Profile-State-Diagram.drawio.png)
 
+The Profile Microservice state model starts in a state of being signed out. From here there are two options, sign in or sign out. In the event of the signing in, the user must input a valid username and password to move into the signed in state but if there request to sign in is invalid, they are sent back to the start, the not signed in state.  In the event of signing up, the user will have to input a valid Date of Birth and Personal Health number which will then be verified. If this request is not met the user will be sent back the not signed in state. If the request is met, an account will be created for the user and they will be prompted to input contact information to finalize the creation of there account. After the user has done that they will be redirected to the signed in state.
+
 ### Appointments Microservice
 ![Appointment State Machine Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-3/State-Machine-Diagrams/Appointment-State-Machine.drawio.png)
 
