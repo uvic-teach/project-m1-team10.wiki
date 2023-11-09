@@ -123,6 +123,6 @@ This state model of the Medical Professional Microservice shows that the microse
 | Jack Klobchar| Design pattern for appointment microservice |
 | Sydney Macdonald | Availability tactic for medical professional microservice, state-machine diagram & description |
 | Saxon Forster| |
-|Tyler Le |  |
+|Tyler Le | Design pattern for the profile microservice |
 | Oluwatoni David | |
 | Noah araki |  |
