@@ -120,6 +120,12 @@ This state model of the Medical Professional Microservice shows that the microse
 ## Activity Model
 ![System Activity Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-3/Activity-Diagram/SENG350-Activity-Diagram.drawio.png)
 
+The system will be used by two different user groups: patients and medical professionals. Each type of user will be able to perform different actions within the system. This is illustrated by the two starting points in the diagram. 
+
+Patients will be required to log in to the system at first, and then they will be able to view their dashboard. From there, they can choose to view their notification, medical history, or their appointments. After selecting notifications, patients can view any referrals they have been notified of. After selecting appointments, patients can create a new appointment with one of their doctors, update existing appointments, or cancel existing appointments. After completing their desired tasks, patients will log out and exit the system.
+
+Medical professionals will also be required to log in to the system first, and they will then be able to view their profile. From there, they can choose to select a patient to view their medical history or refer them to another professional, select their working availability, or view their notifications. After selecting their availability, they can choose to update this availability if it has changed. After selecting notifications, medical professionals can view any referrals they have been notified of and accept or reject these referrals. After completing their desired tasks, professionals will log out and exit the system.
+
 ## Contributions
 
 | Name | Contributions |
