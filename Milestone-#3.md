@@ -31,7 +31,7 @@ This section describes one architecture tactic that manifests in each of the thr
 | *What failures may arise from data unavailability/incorrectness?* | Failures that may arise from unavailable or incorrect data include users not being able to sign in to the system, incorrect appointment data shown to users, as well as users being unable to see the correct medical history for a patient.|
 | *Can faulty data be ignored, cached, recovered, etc?* | Faulty data can be ignored by some services, however data that is required to be highly available must be recovered. |
 | **Mapping among elements** | |
-| *Which artifacts may produce faults? How can they be reconfigured? How quickly?* | |
+| *Which artifacts may produce faults? How can they be reconfigured? How quickly?* | All code artifacts could produce faults. More specifically the compiled code and the data model. They would be reconfigured by fixing the errors on a local machine and then redeploying to production. The rate at which the faults would be fixed would depend on how critical the fault is. |
 | **Resource management** | |
 | *What resources need to be highly available?* | Databases for both Profile and Appointments microservices need to be available to allow for their data to be available to users. |
 | *Can we predict unavailability?* | The Appointments microservice uses the removal from service tactic to keep it's database available, meaning we can predict that this resource is likely to be available. For the rest of the system, it is not feasible to implement any predictive models so it is not possible to accurately predict availability. |
