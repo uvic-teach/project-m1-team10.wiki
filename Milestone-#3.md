@@ -19,15 +19,26 @@ This section describes the construction goals for the system and each microservi
 This section describes one architecture tactic that manifests in each of the three microservices to address the quality attribute of availability.
 
 ### Availability Checklist
-|  | |
+| Checklist | Decisions |
 |-------|------------|
 | **Allocation of responsibility** |  |
+| *Which units need to be highly available?* | The log in functionality in the Profile microservice will need to be highly available to allow users to see the system at all. The appointments microservice will also need to be highly available to allow users to view and update appointments as this is one of the primary functionalities of the system. |
+| *Who detects / repairs / prevents failures?* | Each microservice will detect and handle failures that occur in their respective components. Microservices will provide appropriate error handling messages to the other services interacting with them. |
 | **Coordination model** | |
+| *Who coordinates work under faulty conditions? Who coordinates repairs / reintroduction* |  |
 | **Data model** | |
+| *What data needs to be highly available?* | The user data required to log in as well as the appointment data so that users can see their upcoming appointments. |
+| *What failures may arise from data unavailability/incorrectness?* | Failures that may arise from unavailable or incorrect data include users not being able to sign in to the system, incorrect appointment data shown to users, as well as users being unable to see the correct medical history for a patient.|
+| *Can faulty data be ignored, cached, recovered, etc?* | Faulty data can be ignored by some services, however data that is required to be highly available must be recovered. |
 | **Mapping among elements** | |
+| *Which artifacts may produce faults? How can they be reconfigured? How quickly?* | |
 | **Resource management** | |
+| *What resources need to be highly available?* | Databases for both Profile and Appointments microservices need to be available to allow for their data to be available to users. |
+| *Can we predict unavailability?* | The Appointments microservice uses the removal from service tactic to keep it's database available, meaning we can predict that this resource is likely to be available. For the rest of the system, it is not feasible to implement any predictive models so it is not possible to accurately predict availability. |
 | **Binding time** | |
+| *Is availability plan working for all variations to choose from? What about the binding mechanism's availability?* | |
 | **Choices of technology** | |
+|  | The technology chosen to implement the Medical Professional microservice was TypeScript, which enforces strong typing. This functions as a sanity check for the availability of correct data coming into this system. |
 
 ### Pinging/Echo - Profile Microservice
 The Pinging/Echo tactic is demonstrated in the Profile Microservice through the service being up and running. The service will be up and running on AWS but we will have another service called Uptime Robot that will monitor the uptime and availability of the API. This service will periodically send requests to are API. If the API does not respond to the requests Uptime robot will assume the API is down and notify the manager of the Api that it is down.
