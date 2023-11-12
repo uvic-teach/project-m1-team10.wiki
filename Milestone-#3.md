@@ -144,7 +144,7 @@ Medical professionals will also be required to log in to the system first, and t
 |----- | ------------- |
 | Jack Klobchar| Design pattern for appointment microservice |
 | Sydney Macdonald | Availability tactic for medical professional microservice, state-machine diagram & description, helped with activity diagram and description |
-| Saxon Forster| |
+| Saxon Forster| Appointment Availability Tactic and description, Appointment State Machine Diagram and description|
 |Tyler Le | Design pattern for the profile microservice |
 | Oluwatoni David | Design pattern for medical professional microservice, helped with activity diagram |
 | Noah Araki | Availability Tactic for profile microservice and state machine diagram and textual description  |
