@@ -48,7 +48,7 @@ This quality attribute will be tested by deploying the API to be up and running 
 ### Removal from service - Appointments Microservice
 The removal of service tactic for the Appointments microservice periodically initiates the redeployment of the service, to help mitigate issues from accumulating. This automated process is achieved by using cron-jobs.org to send a GET request to a specific URL within our server API, which triggers the redeployment. This tactic can be easily maintained, as it sends notifications of the redeploy status, allowing for any errors to be addressed quickly.
 
-To test this quality attribute, we will continue to monitor the redeployment logs and verify that the service is running. The downtime of the service will also be measured, as well as any issues that arise.
+To test this quality attribute, we will continue to monitor the redeployment logs and verify that the service is restarting and running correectly. The downtime of the service will also be measured, as well as any issues that arise.
 
 ### Sanity Checking - Medical Professional Microservice
 The Sanity Checking availability tactic is manifested in the design of the Medical Professional Service through explicit typing in the language it is implemented in. This service is implemented in Typescript, which enforces types. This acts as a sanity check by forcing incoming and outgoing data to and from the service to be of a certain type, which allows us to be sure this data is valid and will not cause an error.
