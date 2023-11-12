@@ -1,9 +1,9 @@
 ## Incremental Construction
+This section describes the construction goals for the system and each microservice for this milestone.
 
-*** need to figure out which parts of the system will be completed by the end of this sprint
 ### System Goals
-* will need to do some ui
-* have all APIs connected
+* Have a preliminary UI
+* Have all APIs connected
 
 ### Profile Microservice Goals
 * Login portal for users
@@ -19,14 +19,15 @@
 This section describes one architecture tactic that manifests in each of the three microservices to address the quality attribute of availability.
 
 ### Availability Checklist
-*the checklist should go here*
-* allocation of responsibility
-* coordination model
-* data model
-* mapping among elements
-* resource management
-* binding time
-* choices of technology
+|  | |
+|-------|------------|
+| **Allocation of responsibility** |  |
+| **Coordination model** | |
+| **Data model** | |
+| **Mapping among elements** | |
+| **Resource management** | |
+| **Binding time** | |
+| **Choices of technology** | |
 
 ### Pinging/Echo - Profile Microservice
 The Pinging/Echo tactic is demonstrated in the Profile Microservice through the service being up and running. The service will be up and running on AWS but we will have another service called Uptime Robot that will monitor the uptime and availability of the API. This service will periodically send requests to are API. If the API does not respond to the requests Uptime robot will assume the API is down and notify the manager of the Api that it is down.
@@ -131,7 +132,7 @@ Medical professionals will also be required to log in to the system first, and t
 | Name | Contributions |
 |----- | ------------- |
 | Jack Klobchar| Design pattern for appointment microservice |
-| Sydney Macdonald | Availability tactic for medical professional microservice, state-machine diagram & description |
+| Sydney Macdonald | Availability tactic for medical professional microservice, state-machine diagram & description, helped with activity diagram and description |
 | Saxon Forster| |
 |Tyler Le | Design pattern for the profile microservice |
 | Oluwatoni David | |
