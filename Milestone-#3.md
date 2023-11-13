@@ -79,6 +79,27 @@ def login_view(request):
 ```
 This login_view function is responsible for handling user login through a POST request. It uses Django's authentication system to validate the provided username and password. If the authentication is successful, the user is logged in, and a success message is returned. If authentication fails, a failure message is returned. This view is intended to be used as an API endpoint for user authentication in a Django project.
 
+```python
+def get_user_profile(user):
+from functools import wraps
+from rest_framework.response import Response
+
+def profile_decorator(func):
+    @wraps(func)
+    def wrapper(request, *args, **kwargs):
+        if request.user.is_authenticated:
+            # Retrieve and pass the user profile to the decorated function
+            user_profile = get_user_profile(request.user)
+            return func(request, user_profile, *args, **kwargs)
+        else:
+            return Response({"message": "User not authenticated"})
+
+    return wrapper
+
+```
+
+
+
 
 ### Appointment microservice - Decorator pattern
 
