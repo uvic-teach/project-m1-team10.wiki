@@ -1,9 +1,18 @@
 ## Incremental Construction
 This section describes the construction goals for the system and each microservice for this milestone.
 
-### System Goals
+### Current system demo
+A demo of the current system can be seen [here](https://youtu.be/udfOAJrdAis). The current system implements a rough UI to show the features for account login, register, and logout. There is also a functionality to see a list of appointments for the signed in user.
+
+### Milestone 3 System Goals 
 * Have a preliminary UI with the ability to register for an account, login to an account, logout of an account, view the upcoming appointments for a current user
 * Have all APIs connected
+
+### Milestone 4 System Goals
+* Clean up look of UI
+* Add functionality to create and delete appointments
+* Add functionality for patient and doctor to view health history of patient, and have functionality for doctor to add to the health history of a patient
+* Implement referral system
 
 ### Profile Microservice Goals
 * Login portal for users
