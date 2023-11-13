@@ -61,7 +61,7 @@ This section describes one design pattern that manifests in the design of each o
 
 ### Profile microservice - Decorator pattern
 
-The profile microservice was implemented using the Django web framework and Python. Django follows the Model-View-Controller pattern which helps in structuring the application logic. Decorator patterns enable dynamic enhancements to views and API endpoints, and observer patterns can be used notified other microservices. Techniques such as database shrading, distributing data across multiple database servers has made the microservice well-designed and good componenet of the overall system.
+The profile microservice was implemented using the Django web framework and Python. Django follows the Model-View-Controller pattern which helps in structuring the application logic. Decorator patterns enable dynamic enhancements to views and API endpoints, and observer patterns can be used notified other microservices. Techniques such as database shrading, distributing data across multiple database servers has made the microservice well-designed and good component of the overall system.
 
 ```python
 @api_view(['POST'])
