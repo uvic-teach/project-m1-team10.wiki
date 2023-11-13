@@ -61,7 +61,59 @@ This section describes one design pattern that manifests in the design of each o
 
 ### Profile microservice - Decorator pattern
 
-The profile microservice was implemented using the Django web framework and Python. Django follows the Model-View-Controller pattern which helps in structuring the application logic. Decorator patterns enable dynamic enhancements to views and API endpoints, and observer patterns can be used notified other microservices. Techniques such as database shrading, distributing data across multiple database servers has made the microservice well-designed and good componenet of the overall system.                            
+The profile microservice was implemented using the Django web framework and Python. Django follows the Model-View-Controller pattern which helps in structuring the application logic. Decorator patterns enable dynamic enhancements to views and API endpoints, and observer patterns can be used notified other microservices. Techniques such as database shrading, distributing data across multiple database servers has made the microservice well-designed and good componenet of the overall system.
+
+-- python
+# profiles/views.py
+from rest_framework.decorators import api_view
+from rest_framework.response import Response
+from django.contrib.auth import authenticate, login
+
+@api_view(['POST'])
+def login_view(request):
+    username = request.data.get('username')
+    password = request.data.get('password')
+
+    user = authenticate(request, username=username, password=password)
+
+    if user is not None:
+        login(request, user)
+        return Response({"message": "Login successful"})
+    else:
+        return Response({"message": "Login failed"})
+
+@api_view(['GET'])
+def profile(request):
+    if request.user.is_authenticated:
+        # Retrieve and return the user's profile information
+        user_profile = get_user_profile(request.user)
+        return Response({"username": request.user.username, "email": request.user.email, "profile": user_profile})
+    else:
+        return Response({"message": "User not authenticated"})
+
+# profiles/utils.py
+def get_user_profile(user):
+    # Implement the logic to get the user profile from the Profile Microservice
+    # This could involve making an API request to the Profile Microservice
+    # or querying a local database
+    # ...
+
+# profiles/decorators.py
+from functools import wraps
+from rest_framework.response import Response
+
+def profile_decorator(func):
+    @wraps(func)
+    def wrapper(request, *args, **kwargs):
+        if request.user.is_authenticated:
+            # Retrieve and pass the user profile to the decorated function
+            user_profile = get_user_profile(request.user)
+            return func(request, user_profile, *args, **kwargs)
+        else:
+            return Response({"message": "User not authenticated"})
+
+    return wrapper
+                            
 
 
 ### Appointment microservice - Decorator pattern
