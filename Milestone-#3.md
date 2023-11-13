@@ -2,7 +2,7 @@
 This section describes the construction goals for the system and each microservice for this milestone.
 
 ### System Goals
-* Have a preliminary UI
+* Have a preliminary UI with the ability to register for an account, login to an account, logout of an account, view the upcoming appointments for a current user
 * Have all APIs connected
 
 ### Profile Microservice Goals
@@ -10,6 +10,11 @@ This section describes the construction goals for the system and each microservi
 * Provide some information about their upcoming appointments/events
 
 ### Appointments Microservice Goals
+* Full deployment (currently deployed using Render)
+* Appointment database with API to create, read, update, and delete appointments
+* Ability to filter appointments by user or doctor
+* API endpoint to get the upcoming available appointments for a certain doctor
+
 
 ### Medical Professional Microservice Goals
 * Submit/update working hours & availability to Medical Profession Microservice
@@ -185,7 +190,7 @@ Medical professionals will also be required to log in to the system first, and t
 
 | Name | Contributions |
 |----- | ------------- |
-| Jack Klobchar| Design pattern for appointment microservice |
+| Jack Klobchar| Design pattern for appointment microservice, rough UI for system|
 | Sydney Macdonald | Availability tactic for medical professional microservice, state-machine diagram & description, helped with activity diagram and description |
 | Saxon Forster| Appointment Availability Tactic and description, Appointment State Machine Diagram and description|
 |Tyler Le | Design pattern for the profile microservice, textual description as well as the microservice deployment |
