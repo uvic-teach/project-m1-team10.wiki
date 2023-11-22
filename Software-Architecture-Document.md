@@ -23,6 +23,8 @@
 ## 1.2 How the SAD is Organized
 ## 1.3 How a View is Documented
 # 2  Architecture Background 
+## 2.1 Problem Background
+## 2.2 Solution Background
 # 3  Views 
 ## 3.1  Profile
 ## 3.2  Appointment
