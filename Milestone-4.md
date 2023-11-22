@@ -8,4 +8,13 @@ must plan a set of questions for group 9
 ## Final System Implementation
 
 ## Contribution Summary
+
+| Name | Contributions |
+|----- | ------------- |
+| Jack Klobchar| |
+| Sydney Macdonald |  |
+| Saxon Forster| |
+|Tyler Le |  |
+| Oluwatoni David |  |
+| Noah Araki |  |
  
