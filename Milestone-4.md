@@ -6,6 +6,7 @@ Refer to the Software Architecture Document Wiki
 must plan a set of questions for group 9 
 
 ## Final System Implementation
+I guess the video might go here
 
 ## Contribution Summary
 
