@@ -10,6 +10,9 @@
 ### 3.2  Appointment
 ### 3.3  Doctor Perspective
 ## 4  Relations Among Views
+### 4.1  Profile to Appointment
+### 4.2  Profile to Doctor Perspective
+### 4.3  Appointment to Doctor Perspective
 ## 5  Directory
 ### 5.1  Index
 ### 5.2  Glossary
@@ -20,6 +23,9 @@
 ## 3.2  Appointment
 ## 3.3  Doctor Perspective
 # 4  Relations Among Views
+## 4.1  Profile to Appointment
+## 4.2  Profile to Doctor Perspective
+## 4.3  Appointment to Doctor Perspective
 # 5  Directory
 ## 5.1  Index
 ## 5.2  Glossary
