@@ -17,6 +17,9 @@
 ### 5.1  Index
 ### 5.2  Glossary
 # 1  Documentation Roadmap 
+## 1.1 Purpose and Scope of the SAD
+## 1.2 How the SAD is Organized
+## 1.3 How a View is Documented
 # 2  Architecture Background 
 # 3  Views 
 ## 3.1  Profile
