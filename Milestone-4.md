@@ -1,5 +1,5 @@
 ## Architecture Documentation Package
-Refer to the Software Architecture Document Wiki
+Refer to the [Software Architecture Document Wiki](https://github.com/uvic-teach/project-m1-team10/wiki/Software-Architecture-Document)
 
 
 ## Review of the Architecture Package
