@@ -26,6 +26,17 @@
 ## 2.1 Problem Background
 ## 2.2 Solution Background
 # 3  Views 
+
+In software architecture, a "View" refers to a representation of a system that focuses on specific concerns or perspectives. Views are created to address the diverse needs and interests of stakeholders by providing a way to understand and analyze different aspects of the system's architecture.
+
+Now, let's consider three specific viewpoints: 
+
+*Profile View: The profile view provides a detailed representation of user profiles, outlining attributes, roles, and permissions associated with each profile. This view helps ensure that the system is designed to accommodate the diverse needs and roles of its users.
+
+*Appointments View: The appointment view offers a representation of the scheduling process, including the allocation of time slots and resource availability. This view helps in organizing appointments efficiently, providing a smooth workflow for both healthcare providers and patients.
+
+*Doctor Perspective View: The doctor perspective view presents a tailored representation of the system, emphasizing features and functionalities relevant to healthcare providers. This includes an interface for accessing patient records, managing appointments, and other tools that support medical professionals in delivering effective care.
+
 ## 3.1  Profile
 ## 3.2  Appointment
 ## 3.3  Doctor Perspective
