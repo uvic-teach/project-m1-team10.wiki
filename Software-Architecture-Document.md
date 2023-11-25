@@ -31,15 +31,15 @@ In software architecture, a "View" refers to a representation of a system that f
 
 Now, let's consider three specific viewpoints: 
 
-*Profile View: The profile view provides a detailed representation of user profiles, outlining attributes, roles, and permissions associated with each profile. This view helps ensure that the system is designed to accommodate the diverse needs and roles of its users.
+* Profile View: The profile view provides a detailed representation of user profiles, outlining attributes, roles, and permissions associated with each profile. This view helps ensure that the system is designed to accommodate the diverse needs and roles of its users.
 
-*Appointments View: The appointment view offers a representation of the scheduling process, including the allocation of time slots and resource availability. This view helps in organizing appointments efficiently, providing a smooth workflow for both healthcare providers and patients.
+* Appointments View: The appointment view offers a representation of the scheduling process, including the allocation of time slots and resource availability. This view helps in organizing appointments efficiently, providing a smooth workflow for both healthcare providers and patients.
 
-*Doctor Perspective View: The doctor perspective view presents a tailored representation of the system, emphasizing features and functionalities relevant to healthcare providers. This includes an interface for accessing patient records, managing appointments, and other tools that support medical professionals in delivering effective care.
+* Doctor Perspective View: The doctor perspective view presents a tailored representation of the system, emphasizing features and functionalities relevant to healthcare providers. This includes an interface for accessing patient records, managing appointments, and other tools that support medical professionals in delivering effective care.
 
-## 3.1  Profile
-## 3.2  Appointment
-## 3.3  Doctor Perspective
+## 3.1  Profile View
+## 3.2  Appointment View
+## 3.3  Doctor Perspective View
 # 4  Relations Among Views
 ## 4.1  Profile to Appointment
 ## 4.2  Profile to Doctor Perspective
