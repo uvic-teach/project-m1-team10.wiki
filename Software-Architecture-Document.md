@@ -80,7 +80,7 @@ The Doctor Perspective View in software architecture offers a specialized lens f
 
 ### 3.3.2 Architecture Background
 
-The architecture underpinning the Doctor Perspective View is intricately tailored to meet the distinctive needs of healthcare providers within the software ecosystem. Meticulously designed with a focus on a singular, globally accessible instance, the implementation embraces the Singleton design pattern to ensure optimized resource management and state coherence. Developed using Next.js, a React framework, and deployed as an API on Vercel, the architecture emphasizes not only the responsiveness and scalability demanded by healthcare workflows but also the seamless and dynamic nature of user interactions. The PostgreSQL database, hosted on Render, stands as a reliable and relational repository, managing crucial patient information and appointment data. The integration of Next.js with Vercel ensures a robust and performant foundation for the Doctor Perspective View, offering an intuitive, personalized interface tailored for healthcare providers engaging with patient records and streamlined appointment management tools.
+The architecture underpinning the Doctor Perspective View is intricately tailored to meet the distinctive needs of healthcare providers within the software ecosystem. Meticulously designed with a focus on a singular, globally accessible instance, the implementation embraces the Singleton design pattern to ensure optimized resource management and state coherence. Developed using Next.js and deployed as an API on Vercel, the architecture emphasizes not only the responsiveness and scalability demanded by healthcare workflows but also the seamless and dynamic nature of user interactions. The PostgreSQL database, hosted on Render, stands as a reliable and relational repository, managing crucial patient information and appointment data. The integration of Next.js with Vercel ensures a robust and performant foundation for the Doctor Perspective View, offering an intuitive, personalized interface tailored for healthcare providers engaging with patient records and streamlined appointment management tools.
 
 ### 3.3.3 Variability Mechanism
 
@@ -106,5 +106,11 @@ The link between the Appointment and Doctor Perspective Views is essential. Thro
 ## 5.1  Index
 ## 5.2  Glossary
 API (Application Programming Interface): a software link that allows to applications to talk to each other<br>
-Vercel: A fronted cloud that provides the infrastructure to build a Wed
+Vercel: A fronted cloud that provides the infrastructure to build a wed<br>
+Django: A high-level Python web framework for development<br>
+Next.js: A React web framework for development<br>
+Prisma: <br>
+PostgreSQL: An type of SQL language<br>
+Render: <br>
+Railway: <br>
 
