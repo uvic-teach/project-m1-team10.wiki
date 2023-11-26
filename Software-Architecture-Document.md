@@ -9,6 +9,7 @@
 ### 2.2 Solution Background
 ## 3  Views
 ### 3.1  Profile
+#### 3.1.1 View Description 
 ### 3.2  Appointment
 ### 3.3  Doctor Perspective
 ## 4  Relations Among Views
