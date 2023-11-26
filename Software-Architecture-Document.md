@@ -105,4 +105,6 @@ The link between the Appointment and Doctor Perspective Views is essential. Thro
 # 5  Directory
 ## 5.1  Index
 ## 5.2  Glossary
+API (Application Programming Interface): a software link that allows to applications to talk to eachother
+Vercel: A fronted cloud that provides the infrastructure to build a Wed
 
