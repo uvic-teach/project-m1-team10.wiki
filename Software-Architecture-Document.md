@@ -95,6 +95,9 @@ The Profile, Appointment, and Doctor Perspective Views form a cohesive triad wit
 The relationships that exist between the Appointment and Profile Views create a smooth software system integration. Users can view personalized information about themselves, including appointment schedules, in the Profile View. The Appointment View, where users may make new appointments and cancel old ones, is dynamically linked to this data. In order to provide a consistent and real-time representation of scheduled activities, the reciprocal relationship makes sure that changes made in the Appointment View, such as making or cancelling appointments, are reflected in the user's profile. Through the centralization of appointment-related tasks inside the Appointment View and the provision of a comprehensive dashboard for managing and reviewing personal data and planned appointments within the Profile View, this interplay improves user experience.
 
 ## 4.2  Profile to Doctor Perspective
+
+A regulated information flow inside the software system is established by the interaction between the Profile and Doctor Perspective Views. Patients, as seen in the Profile View, are not very visible and cannot obtain doctor information. On the other hand, physicians have complete access to patient profiles through the use of the Doctor Perspective read, which allows them to read relevant information and take notes. Doctors and patients are linked to one another through this process, which enables doctors to relate notes to particular patients. Furthermore, the schedule of appointments acts as a vital link between patients and doctors by arranging their meetings in advance. Doctors are guaranteed to have the information they need to treat patients effectively because to this complex interconnectedness, and patient privacy is protected by regulated access within the Profile View.
+
 ## 4.3  Appointment to Doctor Perspective
 # 5  Directory
 ## 5.1  Index
