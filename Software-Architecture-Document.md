@@ -42,6 +42,13 @@ Now, let's consider three specific viewpoints:
 
 The Profile View in software architecture offers a focused perspective on the user profile management within a system. Tailored to address concerns of system administrators, user experience designers, and security personnel, this view provides a visual or documented representation of user attributes, roles, and access privileges. It encompasses crucial components such as user characteristics, assigned roles, and specific permissions, aiding in security planning, user experience design, and administrative configuration. The Profile View ensures that the system aligns with diverse user needs, promotes effective communication among stakeholders, and plays a vital role in security implementation and user interface design.
 
+### 3.1.2 Architecture Background
+
+The architecture of the Profile View is designed to efficiently manage user profiles within a software system, with a primary focus on security, user experience, and seamless administrative configuration. Leveraging the Decorator design pattern, the Profile View employs a modular and extensible approach to enhance user attributes, roles, and access privileges dynamically. Implemented in Django, a Python web framework, this API-based architecture ensures flexibility and ease of development. The system is hosted on Vercel, providing scalability and performance, while the PostgreSQL database, hosted on Railway, serves as a robust and relational data store for storing user-related information. The Django ORM (Object-Relational Mapping) seamlessly integrates with PostgreSQL, enabling efficient data retrieval and manipulation. This architecture ensures a cohesive and scalable solution for managing user profiles with the added benefits of a decorator pattern, Django's framework capabilities, and reliable hosting on Vercel and Railway.
+
+### Variability Mechanism 
+
+
 ## 3.2  Appointment View
 ## 3.3  Doctor Perspective View
 # 4  Relations Among Views
