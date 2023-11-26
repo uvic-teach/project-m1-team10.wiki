@@ -99,6 +99,9 @@ The relationships that exist between the Appointment and Profile Views create a 
 A regulated information flow inside the software system is established by the interaction between the Profile and Doctor Perspective Views. Patients, as seen in the Profile View, are not very visible and cannot obtain doctor information. On the other hand, physicians have complete access to patient profiles through the use of the Doctor Perspective read, which allows them to read relevant information and take notes. Doctors and patients are linked to one another through this process, which enables doctors to relate notes to particular patients. Furthermore, the schedule of appointments acts as a vital link between patients and doctors by arranging their meetings in advance. Doctors are guaranteed to have the information they need to treat patients effectively because to this complex interconnectedness, and patient privacy is protected by regulated access within the Profile View.
 
 ## 4.3  Appointment to Doctor Perspective
+
+The link between the Appointment and Doctor Perspective Views is essential. Through the use of the Doctor Perspective View, doctors can modify or cancel patient appointments, which directly affects the Appointment View. At the same time, physicians can start the appointment-setting process by using the Appointment View to make new appointments with patients. A dynamic and well-organized appointment management system is ensured by this bidirectional connection, which enables medical professionals to effectively arrange appointments, make required modifications, and deliver the best possible care. The way these perspectives interact creates a strong foundation for the software system's cooperative, patient-focused appointment scheduling management.
+
 # 5  Directory
 ## 5.1  Index
 ## 5.2  Glossary
