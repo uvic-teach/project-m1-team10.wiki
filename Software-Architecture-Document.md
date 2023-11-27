@@ -71,6 +71,7 @@ The architecture of the Appointment View is crafted to proficiently handle the s
 
 ### 3.2.3 Variability Mechanism
 
+In the context of a Django application's settings.py file, a pivotal variability mechanism revolves around the DEBUG boolean setting. This setting dictates whether the application is in debug mode, with DEBUG set to True enabling detailed error pages on the web interface. For the appointment view, developers can leverage this mechanism by incorporating a conditional check in the relevant view or template. This allows for the conditional display of appointment details based on the application's debug mode, ensuring that sensitive information remains hidden in a production environment. By simply toggling the DEBUG setting in the settings.py file, developers can seamlessly control the level of error information displayed. This facilitates effective debugging during development while upholding security standards in a production setting.
 
 ## 3.3  Doctor Perspective View
 
