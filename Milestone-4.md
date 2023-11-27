@@ -3,7 +3,20 @@ Refer to the [Software Architecture Document Wiki](https://github.com/uvic-teach
 
 
 ## Review of the Architecture Package
-must plan a set of questions for group 9 
+### 1. Question Set Name:
+
+### 2. Purpose
+
+### 3. Stakeholders and Concerns
+
+### 4a. Questions
+
+### 4b. Expected Answer
+
+### 4c. Critically
+
+### 5. Advice
+
 
 ## Final System Implementation
 I guess the video might go here
