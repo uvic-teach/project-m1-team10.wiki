@@ -3,11 +3,13 @@ Refer to the [Software Architecture Document Wiki](https://github.com/uvic-teach
 
 
 ## Review of the Architecture Package
-### 1. Question Set Name:
+### 1. Question Set Name: Supporting Development
 
 ### 2. Purpose
+The purpose of this question set is to get support and feedback of what has been done and why or how it can be improved
 
 ### 3. Stakeholders and Concerns
+Everyone who is a partner in the architecture of the software should be up to date with what is going on 
 
 ### 4a. Questions
 
