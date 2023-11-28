@@ -17,10 +17,12 @@
         1. View Description 
         2. Architecture Background
         3. Variability Mechanism
+        4. State Diagram
     3.  Doctor Perspective
         1. View Description 
         2. Architecture Background
         3. Variability Mechanism
+        4. State Diagram
 4. [Relations Among Views](https://github.com/uvic-teach/project-m1-team10/wiki/Software-Architecture-Document#3--relations-among-views)
     1.  Profile to Appointment
     2.  Profile to Doctor Perspective
@@ -62,6 +64,13 @@ The architecture of the Profile View is designed to efficiently manage user prof
 
 Incorporating a dynamic configuration file approach enhances the variability of the Profile View. The system can be configured through external files that specify user attributes, roles, and permissions. Employing the Decorator pattern, these configuration files can dynamically modify or extend the behavior of the Profile View without altering the core codebase. Each configuration file corresponds to a specific set of attributes or roles, enabling administrators to customize the system behavior based on varying user requirements. The approach facilitates easy adaptation to evolving user needs without the need for code redeployment. Additionally, the Django framework's settings module and Vercel's environment variables can be utilized to seamlessly integrate and manage these dynamic configuration files, ensuring a highly adaptable and maintainable Profile View architecture.
 
+### 3.1.4 State Diagram
+
+![Profile State Machine Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-3/State-Machine-Diagrams/Profile-State-Diagram.drawio.png)
+
+The Profile Microservice state model starts in a state of being signed out. From here there are two options, sign in or sign out. In the event of the signing in, the user must input a valid username and password to move into the signed in state but if there request to sign in is invalid, they are sent back to the start, the not signed in state.  In the event of signing up, the user will have to input a valid Date of Birth and Personal Health number which will then be verified. If this request is not met the user will be sent back the not signed in state. If the request is met, an account will be created for the user and they will be prompted to input contact information to finalize the creation of their account. After the user has done that, they will be redirected to the signed in state.
+
+
 ## 3.2  Appointment View
 
 ### 3.2.1 View Description
@@ -76,6 +85,12 @@ The architecture of the Appointment View is crafted to proficiently handle the s
 
 Within the Django application's settings.py file, a variability mechanism revolves around the DEBUG boolean setting. This setting dictates whether the application is in debug mode, with DEBUG set to True enabling detailed error pages on the web interface. For the appointment view, developers can leverage this mechanism by incorporating a conditional check in the relevant view or template. This allows for the conditional display of appointment details based on the application's debug mode, ensuring that sensitive information remains hidden in a production environment. By simply toggling the DEBUG setting in the settings.py file, developers can seamlessly control the level of error information displayed. This facilitates effective debugging during development while upholding security standards in a production setting.
 
+### 3.2.4 State Diagram
+
+![Appointment State Machine Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-3/State-Machine-Diagrams/Appointment-State-Machine.drawio.png)
+
+The Appointment Microservice state model shows that the microservice begins in an idle state waiting for a request. From this state, the microservice can be requested to search the appointment database by the current posted schedule or by patient or doctor ID. The requested information is then fetched from the database and displayed. If an error occurs during the fetching state, the system will switch to the error state and then return to idling. From the display state, the microservice can either return to idle, or send a request to post various information to the database. This includes booking an appointment, updating appointment details, or canceling an appointment. The system enters the posting state, and the information is entered into the correct endpoint in the database. If an error occurs, the system will enter the error state and then return to idling. If posting the information is successful, the system will return to idling.
+
 ## 3.3  Doctor Perspective View
 
 ### 3.3.1 View Description 
@@ -89,6 +104,13 @@ The architecture underpinning the Doctor Perspective View is intricately tailore
 ### 3.3.3 Variability Mechanism
 
 The Doctor Perspective View incorporates a dynamic availability management mechanism, leveraging Prisma's 'upsert' API to efficiently handle updates and creations of doctor availability. This mechanism allows for the seamless modification of availability records tied to a doctor's account. When a doctor's availability needs to be updated, the system uses the 'upsert' functionality to check if the record exists. If it does, the record is updated with the new availability information; if not, a new availability record is created. A key constraint is that the doctor's account must exist, ensuring the availability data is correctly linked. This approach provides a flexible and adaptive solution for managing doctor availability within the Doctor Perspective View, facilitating real-time updates and ensuring accurate representation of the dynamic schedules of healthcare providers. The integration of Prisma with Next.js further enhances the efficiency of database interactions, contributing to a seamless and responsive user experience for healthcare providers.
+
+### 3.3.4 State Diagram
+
+![Medical Professional State Machine Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-3/State-Machine-Diagrams/Med-Prof-State-Machine.drawio.png)
+
+This state model of the Medical Professional Microservice shows that the microservice begins in a signed out state, and after valid credentials are entered and verified, the microservice enters a signed-in state. If a patient profile or the availability is selected, the service will enter a fetching state while it gets the data from its respective end point. If the service cannot fetch the data and encounters an error, it will enter an error state before returning to the default signed-in state. If the data is successfully fetched, the service will then display the data. If the user chooses to update the data they are viewing, the system will enter a posting state while it posts the new data to its respective end point, otherwise they can return to the default signed-in state. If the service encounters an error and cannot post the data, it will enter an error state before returning to the default signed-in state. If it successfully posts the data, it will return to the default signed-in state. By logging out, the service will re-enter a signed-out state, and from there the service can be exited.
+
 
 # 4  Relations Among Views
 
