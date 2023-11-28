@@ -41,6 +41,7 @@ The developers are concerned that the SAD has enough detail to allow them to bas
 In the case of the developers and software architects, a persuasive justification for each question should be presented to create a convincing argument that the SAD entails all the important attributes to implement the design.
 
 ### 4c. Criticality
+Any concerns or flaws of questions should be held to the highest significance and be address with clarification by the stakeholders.
 
 ### 5. Advice
 
