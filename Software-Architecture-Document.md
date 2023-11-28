@@ -60,6 +60,10 @@ Each view is documented in the following format:
 
 # 2  Architecture Background 
 ## 2.1 Problem Background
+### System Overview
+
+The healthcare industry in Canada faces a challenge with the lack of a unified Electronic Health Record (EHR) system, prompting the need for a solution that combines common healthcare tasks into a cohesive platform. This proposed EHR system focuses on providing a streamlined system accessible to patients with a valid Canadian Personal Health Number (PHN) or medical professionals. Once logged in, users are able to view the availability of medical professionals available to them, book or manage upcoming appointments, or see their appointment history. Medical professionals are also able to update their availability, view and edit patient information, or refer patients to other medical professionals.
+
 ## 2.2 Solution Background
 # 3  Views 
 
