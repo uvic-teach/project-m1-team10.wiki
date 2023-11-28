@@ -27,8 +27,9 @@ Everyone who is a partner in the architecture of the software system should be u
 1. Are you able to see what parts need development?
 2. For the units that require development, are you able to tell how much developmental resources they will take?
 3. Is there enough development resources?
-4. Can a schedule be laid out for this development?
+4. Can a schedule of what needs to be done be laid out for this development?
 5. Are there enough descriptions to implement certain units of the design? 
+6. Is there enough description to know when a view should be changed in the system?
 
 
 
