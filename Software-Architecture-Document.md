@@ -54,7 +54,7 @@ Each view is documented in the following format:
 
 * Architecture Background: Describes the design patterns and technologies used within the microservices software architecture.
 
-* Variability Mechanism: Describes the benefits and goals of using specific technologies and design patterns within the microservice.
+* Variability Mechanism: Describes how the system can be reconfigured using the technologies and design patterns to achieve different outcomes within the microservice.
 
 * State Diagram: A UML state diagram representation of the microservice, as well as a textual description of what is required within the system to transfer between states. 
 
