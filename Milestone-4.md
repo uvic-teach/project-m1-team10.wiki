@@ -6,7 +6,7 @@ Refer to the [Software Architecture Document Wiki](https://github.com/uvic-teach
 ### 1. Question Set Name: Supporting Development
 
 ### 2. Purpose
-The purpose of this question set is to get support and feedback on the current state of the Software Architecture Document, and why or how it can be improved in the context of supporting the development of the system it describes.
+The purpose of this question set is to get support and feedback on the current state of the Software Architecture Document (SAD), and why or how it can be improved in the context of supporting the development of the system it describes.
 
 ### 3. Stakeholders and Concerns
 Everyone who is a partner in the architecture of the software system should be up to date with its contents.
@@ -24,9 +24,6 @@ The developers are concerned that the SAD has enough detail to allow them to bas
 5. Are there any grey areas in the description that will cause uncertainties in decision blocks of the development?
 
 
-
-
-
 **Respondents:** Developers
 1. Are you able to see what parts need development?
 2. For the units that require development, are you able to tell how much developmental resources they will take?
@@ -36,12 +33,11 @@ The developers are concerned that the SAD has enough detail to allow them to bas
 6. Is there enough description to know when a view should be changed in the system?
 
 
-
 ### 4b. Expected Answer
 In the case of the developers and software architects, a persuasive justification for each question should be presented to create a convincing argument that the SAD entails all the important attributes to implement the design.
 
 ### 4c. Criticality
-Any concerns or flaws of questions should be held to the highest significance and be address with clarification by the stakeholders.
+Any concerns or flaws arising from the questions should be considered highly significant and be addressed with clarification by the stakeholders and subsequent changes to the SAD.
 
 ### 5. Advice
 
