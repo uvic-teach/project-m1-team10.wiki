@@ -14,9 +14,9 @@ Everyone who is a partner in the architecture of the software system should be u
 ### 4a. Questions
 **Respondents:** System Architects
 1. Between units are you able to see different dependencies?
-2. Does each unit that requires development have enough description to develop a suitable unit?
-3. Are there enough different units of description to allow the development of the system?
-4. How are you able to tell if the unit that requires development has enough description?
+2. Does each view that requires development have enough description to develop a suitable view?
+3. Are there enough different views of description to allow the development of the system?
+4. How are you able to tell if the view that requires development has enough description?
 5. Are there any grey areas in the description that will cause uncertainties in decision blocks of the development?
 
 
