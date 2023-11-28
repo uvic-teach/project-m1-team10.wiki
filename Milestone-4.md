@@ -24,7 +24,7 @@ Everyone who is a partner in the architecture of the software system should be u
 
 
 **Respondents:** Developers
-1. Are you able to see what parts need development resources?
+1. Are you able to see what parts need development?
 2. For the units that require development, are you able to tell how much developmental resources they will take?
 3. Is there enough development resources?
 4. Can a schedule be laid out for this development?
