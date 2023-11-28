@@ -6,16 +6,16 @@ Refer to the [Software Architecture Document Wiki](https://github.com/uvic-teach
 ### 1. Question Set Name: Supporting Development
 
 ### 2. Purpose
-The purpose of this question set is to get support and feedback of what has been done and why or how it can be improved
+The purpose of this question set is to get support and feedback on the current state of the Software Architecture Document, and why or how it can be improved in the context of supporting the development of the system it describes.
 
 ### 3. Stakeholders and Concerns
-Everyone who is a partner in the architecture of the software should be up to date with what is going on 
+Everyone who is a partner in the architecture of the software system should be up to date with its contents.
 
 ### 4a. Questions
 
 ### 4b. Expected Answer
 
-### 4c. Critically
+### 4c. Criticality
 
 ### 5. Advice
 
