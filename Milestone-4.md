@@ -16,7 +16,8 @@ Everyone who is a partner in the architecture of the software system should be u
 1. Are you able to see parts need development resources?
 2. Between units are you able to see different runtime dependencies?
 3. Can a schedule be laid out for this development?
-4. is there enough development resources?
+4. Is there enough development resources?
+5. For the units that require development, are you able to tell how much developmental resources they will take?
 
 
 
