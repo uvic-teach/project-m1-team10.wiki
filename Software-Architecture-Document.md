@@ -46,6 +46,8 @@ The SAD is organized into the following sections:
 
 * Relations Among Views: This section defines the relationship and connections between the individual views. It clarifies the interdependencies and interactions that are made between components.
 
+* Directory: This section provides additional information by sourcing referenced materials and displaying a glossary of technical terms that may be unknown to the reader.
+
 ## 1.3 How a View is Documented
 # 2  Architecture Background 
 ## 2.1 Problem Background
