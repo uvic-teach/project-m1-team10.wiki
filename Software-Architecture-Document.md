@@ -10,7 +10,9 @@
     1.  Profile
         1. View Description 
         2. Architecture Background
-        3. Variability Mechanism 
+        3. Variability Mechanism
+        4. State Diagram
+
     2.  Appointment
         1. View Description 
         2. Architecture Background
