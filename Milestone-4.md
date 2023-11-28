@@ -11,6 +11,10 @@ The purpose of this question set is to get support and feedback on the current s
 ### 3. Stakeholders and Concerns
 Everyone who is a partner in the architecture of the software system should be up to date with its contents.
 
+The system architects are concerned that the SAD is a comprehensive description of the system and contains enough information to allow for development of the system.
+
+The developers are concerned that the SAD has enough detail to allow them to base their implementation off of the information in the SAD.
+
 ### 4a. Questions
 **Respondents:** System Architects
 1. Between units are you able to see different dependencies?
@@ -28,7 +32,7 @@ Everyone who is a partner in the architecture of the software system should be u
 2. For the units that require development, are you able to tell how much developmental resources they will take?
 3. Is there enough development resources?
 4. Can a schedule of what needs to be done be laid out for this development?
-5. Are there enough descriptions to implement certain units of the design? 
+5. Are there enough descriptions to implement all units of the design? 
 6. Is there enough description to know when a view should be changed in the system?
 
 
