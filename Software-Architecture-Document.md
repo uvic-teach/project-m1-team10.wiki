@@ -44,6 +44,8 @@ The SAD is organized into the following sections:
 
 * Views: This section provides distinct viewpoints of the various components within the system. The Profile View, Appointments View, and Doctor Perspective View, document and describe the architectural background, variability mechanisms, and state diagrams of each component.
 
+* Relations Among Views: This section defines the relationship and connections between the individual views. It clarifies the interdependencies and interactions that are made between components.
+
 ## 1.3 How a View is Documented
 # 2  Architecture Background 
 ## 2.1 Problem Background
