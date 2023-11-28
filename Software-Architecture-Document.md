@@ -36,6 +36,12 @@
 ## 1.1 Purpose and Scope of the SAD
 The primary purpose of this Software Architecture Document (SAD) is to provide a comprehensive understanding of the software architecture within the defined scope. The SAD specifies the software architecture for the microservices: the Patient Profile, Appointments Manager, and Medical Professional Perspective. They are the critical components of the system’s architecture, structure as well as interaction.  The architectural decisions for the uses cases focus on the elements that are crucial to end user interactions, appointment management or healthcare workflows. The SAD emphasizes different, unique structures related to each use case. The SAD also addresses how the behaviour of each element contributes to the functionality of the overall system. 
 ## 1.2 How the SAD is Organized
+The SAD is organized into the following sections:
+
+* Documentation Roadmap: This initial section outlines the purpose and scope of the SAD. It serves as a guide for readers, providing them with an overview of the document's contents and organization.
+
+* Architecture Background: This section describes the problem and solution background which drove the development of the software architecture. It defines the driving constraints and factors which shaped the development of the architecture.
+
 ## 1.3 How a View is Documented
 # 2  Architecture Background 
 ## 2.1 Problem Background
