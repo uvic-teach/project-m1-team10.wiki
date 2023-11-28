@@ -12,6 +12,11 @@ The purpose of this question set is to get support and feedback on the current s
 Everyone who is a partner in the architecture of the software system should be up to date with its contents.
 
 ### 4a. Questions
+1. Are you able to see parts need development resources?
+2. Between units are you able to see different runtime dependencies?
+3. Can a schedule be laid out for this development?
+
+
 
 ### 4b. Expected Answer
 
