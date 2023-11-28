@@ -32,6 +32,8 @@ The developers are concerned that the SAD has enough detail to allow them to bas
 5. Are there enough descriptions to implement all units of the design? 
 6. Is there enough description to know when a view should be changed in the system?
 
+**Respondents:** All stakeholders
+1. Can you identify open, partially resolved, or unresolved issues in the SAD?
 
 ### 4b. Expected Answer
 In the case of the developers and software architects, a persuasive justification for each question should be presented to create a convincing argument that the SAD entails all the important attributes to implement the design.
