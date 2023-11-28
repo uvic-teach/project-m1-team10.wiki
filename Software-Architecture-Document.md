@@ -1,32 +1,33 @@
-
 # Table of Contents
-## 1  Documentation Roadmap 
-### 1.1 Purpose and Scope of the SAD
-### 1.2 How the SAD is Organized
-### 1.3 How a View is Documented
-## 2  Architecture Background
-### 2.1 Problem Background
-### 2.2 Solution Background
-## 3  Views
-### 3.1  Profile
-#### 3.1.1 View Description 
-#### 3.1.2 Architecture Background
-#### 3.1.3 Variability Mechanism 
-### 3.2  Appointment
-#### 3.2.1 View Description 
-#### 3.2.2 Architecture Background
-#### 3.2.3 Variability Mechanism
-### 3.3  Doctor Perspective
-#### 3.3.1 View Description 
-#### 3.3.2 Architecture Background
-#### 3.3.3 Variability Mechanism
-## 4  Relations Among Views
-### 4.1  Profile to Appointment
-### 4.2  Profile to Doctor Perspective
-### 4.3  Appointment to Doctor Perspective
-## 5  Directory
-### 5.1  Index
-### 5.2  Glossary
+1. [Documentation Roadmap](https://github.com/uvic-teach/project-m1-team10/wiki/Software-Architecture-Document#1--documentation-roadmap)
+    1. Purpose and Scope of the SAD
+    2. How the SAD is Organized
+    3. How a View is Documented
+2. [Architecture Background](https://github.com/uvic-teach/project-m1-team10/wiki/Software-Architecture-Document#2--architecture-background)
+    1. Problem Background
+    2. Solution Background
+3. [Views](https://github.com/uvic-teach/project-m1-team10/wiki/Software-Architecture-Document#3--views)
+    1.  Profile
+        1. View Description 
+        2. Architecture Background
+        3. Variability Mechanism 
+    2.  Appointment
+        1. View Description 
+        2. Architecture Background
+        3. Variability Mechanism
+    3.  Doctor Perspective
+        1. View Description 
+        2. Architecture Background
+        3. Variability Mechanism
+4. [Relations Among Views](https://github.com/uvic-teach/project-m1-team10/wiki/Software-Architecture-Document#3--relations-among-views)
+    1.  Profile to Appointment
+    2.  Profile to Doctor Perspective
+    3.  Appointment to Doctor Perspective
+5. [Directory](https://github.com/uvic-teach/project-m1-team10/wiki/Software-Architecture-Document#5--directory)
+    1.  Index
+    2.  Glossary
+
+
 # 1  Documentation Roadmap 
 ## 1.1 Purpose and Scope of the SAD
 ## 1.2 How the SAD is Organized
@@ -106,12 +107,14 @@ The link between the Appointment and Doctor Perspective Views is essential. Thro
 # 5  Directory
 ## 5.1  Index
 ## 5.2  Glossary
-API (Application Programming Interface): a software link that allows to applications to talk to each other<br>
-Vercel: A fronted cloud that provides the infrastructure to build a wed<br>
-Django: A high-level Python web framework for development<br>
-Next.js: A React web framework for development<br>
-Prisma: <br>
-PostgreSQL: An type of SQL language<br>
-Render: <br>
-Railway: <br>
+| Term | Definition |
+| :---- | :---------- |
+| Application Programming Interface (API) | A software link that allows to applications to talk to each other |
+| Vercel | A frontend cloud that provides the infrastructure to build a web application |
+| Django | A high-level Python web framework for development |
+| Next.js | A React web framework for development |
+| Prisma | |
+| PostgreSQL | A type of SQL database |
+| Render | |
+| Railway | |
 
