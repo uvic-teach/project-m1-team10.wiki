@@ -13,7 +13,9 @@ Everyone who is a partner in the architecture of the software system should be u
 
 ### 4a. Questions
 **Respondents:** System Architects
-1. Between units are you able to see different runtime dependencies?
+1. Between units are you able to see different dependencies?
+2. Does each unit that requires development have enough description to develop a suitable unit?
+3. Are there enough different units of description to allow the development of the system?
 
 
 
