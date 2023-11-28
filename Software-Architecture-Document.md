@@ -49,6 +49,15 @@ The SAD is organized into the following sections:
 * Directory: This section provides additional information by sourcing referenced materials and displaying a glossary of technical terms that may be unknown to the reader.
 
 ## 1.3 How a View is Documented
+Each view is documented in the following format:
+* View Description: Provides a description of the functionalities and features the microservice is designed to address.
+
+* Architecture Background: Describes the design patterns and technologies used within the microservices software architecture.
+
+* Variability Mechanism: Describes the benefits and goals of using specific technologies and design patterns within the microservice.
+
+* State Diagram: A UML state diagram representation of the microservice, as well as a textual description of what is required within the system to transfer between states. 
+
 # 2  Architecture Background 
 ## 2.1 Problem Background
 ## 2.2 Solution Background
