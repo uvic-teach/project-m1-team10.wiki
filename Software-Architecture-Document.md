@@ -80,61 +80,64 @@ Now, let's consider three specific viewpoints:
 
 * Doctor Perspective View: The doctor perspective view presents a tailored representation of the system, emphasizing features and functionalities relevant to healthcare providers. This includes an interface for accessing patient records, managing appointments, and other tools that support medical professionals in delivering effective care.
 
-## 3.1  Profile View
-### 3.1.1 View Description 
+## 3.1 Component & Connector View
+
+![Component & Connector Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-2/Component-Diagrams/System-C%26C-Diagram.drawio.png)
+## 3.2  Profile View
+### 3.2.1 View Description 
 
 The Profile View in software architecture offers a focused perspective on the user profile management within a system. Tailored to address concerns of system administrators, user experience designers, and security personnel, this view provides a visual or documented representation of user attributes, roles, and access privileges. It encompasses crucial components such as user characteristics, assigned roles, and specific permissions, aiding in security planning, user experience design, and administrative configuration. The Profile View ensures that the system aligns with diverse user needs, promotes effective communication among stakeholders, and plays a vital role in security implementation and user interface design.
 
-### 3.1.2 Architecture Background
+### 3.2.2 Architecture Background
 
 The architecture of the Profile View is designed to efficiently manage user profiles within a software system, with a primary focus on user experience, and seamless administrative configuration. Leveraging the Decorator design pattern, the Profile View employs a modular and extensible approach to enhance user attributes, roles, and access privileges dynamically. Implemented in Django, a Python web framework, this API-based architecture ensures flexibility and ease of development. The system is hosted on Vercel, providing scalability and performance, while the PostgreSQL database, hosted on Railway, serves as a robust and relational data store for storing user-related information. The Django ORM (Object-Relational Mapping) seamlessly integrates with PostgreSQL, enabling efficient data retrieval and manipulation. This architecture ensures a cohesive and scalable solution for managing user profiles with the added benefits of a decorator pattern, Django's framework capabilities, and reliable hosting on Vercel and Railway. By following this architecture background structure, it ensures that our system provide a user-friendly, easy experience for users to navigate.
 
-### 3.1.3 Variability Mechanism 
+### 3.2.3 Variability Mechanism 
 
 Incorporating a dynamic configuration file approach enhances the variability of the Profile View. The system can be configured through external files that specify user attributes, roles, and permissions. Employing the Decorator pattern, these configuration files can dynamically modify or extend the behaviour of the Profile View without altering the core codebase. Each configuration file corresponds to a specific set of attributes or roles, enabling administrators to customize the system behaviour based on varying user requirements. The approach facilitates easy adaptation to evolving user needs without the need for code redeployment. Additionally, the Django framework's settings module and Vercel's environment variables can be utilized to seamlessly integrate and manage these dynamic configuration files, ensuring a highly adaptable and maintainable Profile View architecture.
 
-### 3.1.4 State Diagram
+### 3.2.4 State Diagram
 
 ![Profile State Machine Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-3/State-Machine-Diagrams/Profile-State-Diagram.drawio.png)
 
 The Profile Microservice state model starts in a state of being signed out. From here there are two options, sign in or sign out. In the event of signing in, the user must input a valid username and password to move into the signed-in state but if their request to sign in is invalid, they are sent back to the start, the not signed-in state.  In the event of signing up, the user will have to input a valid Date of Birth and Personal Health number which will then be verified. If this request is not met the user will be sent back the not signed-in state. If the request is met, an account will be created for the user and they will be prompted to input contact information to finalize the creation of their account. After the user has done that, they will be redirected to the signed-in state.
 
 
-## 3.2  Appointment View
+## 3.3  Appointment View
 
-### 3.2.1 View Description
+### 3.3.1 View Description
 
 The Appointment View in software architecture provides a dedicated perspective for managing and representing the scheduling and administration of appointments within a system. This view is designed to address concerns related to the lifecycle of appointments, encompassing creation, modification, and cancellation. Stakeholders, including healthcare providers, administrators, and patients, benefit from the Appointment View's representation of the scheduling process. The view outlines key aspects such as time slot allocation, resource availability, and the overall coordination of appointments. This visual or documented representation aids in organizing appointments efficiently, contributing to a streamlined workflow for both healthcare providers and patients. The Appointment View plays a crucial role in ensuring that the system's architecture aligns with the dynamic and time-sensitive nature of appointment management within various contexts, such as healthcare systems or service-oriented platforms.
 
-### 3.2.2 Architecture Background
+### 3.3.2 Architecture Background
 
 The architecture of the Appointment View is crafted to proficiently handle the scheduling and management of appointments within a software system, with a primary emphasis on flexibility, user experience, and seamless database interaction. Utilizing the Decorator design pattern, the Appointment View creates a commutable advance to further appointment-related functionalities dynamically. Developed in Django, and deployed as an API on Render, the architecture ensures responsiveness, and ease of integration with other services. The PostgreSQL database, also hosted on Render, serves as a strong relational data store, efficiently storing and retrieving appointment data. The Django ORM (Object-Relational Mapping) integrated with PostgreSQL, providing a high-performance and maintainable solution for appointment management. This architecture, hosted on Render, offers a reliable and scalable platform for the Appointment View, ensuring a seamless and responsive experience for healthcare providers, administrators, and patients interacting with the appointment scheduling system.
 
-### 3.2.3 Variability Mechanism
+### 3.3.3 Variability Mechanism
 
 Within the Django application's settings.py file, a variability mechanism revolves around the DEBUG boolean setting. This setting dictates whether the application is in debug mode, with DEBUG set to True enabling detailed error pages on the web interface. For the appointment view, developers can leverage this mechanism by incorporating a conditional check in the relevant view or template. This allows for the conditional display of appointment details based on the application's debug mode, ensuring that sensitive information remains hidden in a production environment. By simply toggling the DEBUG setting in the settings.py file, developers can seamlessly control the level of error information displayed. This facilitates effective debugging during development while upholding security standards in a production setting.
 
-### 3.2.4 State Diagram
+### 3.3.4 State Diagram
 
 ![Appointment State Machine Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-3/State-Machine-Diagrams/Appointment-State-Machine.drawio.png)
 
 The Appointment Microservice state model shows that the microservice begins in an idle state waiting for a request. From this state, the microservice can be requested to search the appointment database by the current posted schedule or by patient or doctor ID. The requested information is then fetched from the database and displayed. If an error occurs during the fetching state, the system will switch to the error state and then return to idling. From the display state, the microservice can either return to idle, or send a request to post various information to the database. This includes booking an appointment, updating appointment details, or canceling an appointment. The system enters the posting state, and the information is entered into the correct endpoint in the database. If an error occurs, the system will enter the error state and then return to idling. If posting the information is successful, the system will return to idling.
 
-## 3.3  Doctor Perspective View
+## 3.4  Doctor Perspective View
 
-### 3.3.1 View Description 
+### 3.4.1 View Description 
 
 The Doctor Perspective View in software architecture offers a specialized lens for healthcare providers within a system, concentrating on their unique concerns and requirements. This view is intricately designed to address the needs of medical professionals, emphasizing features such as seamless access to patient information, efficient appointment management, and an overall user experience tailored to the intricacies of healthcare workflows. Stakeholders, primarily comprising doctors and medical staff, benefit from this view's representation of the system, which highlights functionalities critical to delivering effective care. This View provides a detailed depiction of interfaces for accessing patient records, managing appointments, and tools specific to healthcare providers, ensuring a user-friendly and intuitive experience aligned with the distinct workflows of medical professionals within the broader software system.
 
-### 3.3.2 Architecture Background
+### 3.4.2 Architecture Background
 
 The architecture underpinning the Doctor Perspective View is intricately tailored to meet the distinctive needs of healthcare providers within the software ecosystem. Meticulously designed with a focus on a singular, globally accessible instance, the implementation embraces the Singleton design pattern to ensure optimized resource management and state coherence. Developed using Next.js and deployed as an API on Vercel, the architecture emphasizes not only the responsiveness and scalability demanded by healthcare workflows but also the seamless and dynamic nature of user interactions. The PostgreSQL database, hosted on Render, stands as a reliable and relational repository, managing crucial patient information and appointment data. The integration of Next.js with Vercel ensures a robust and performant foundation for the Doctor Perspective View, offering an intuitive, personalized interface tailored for healthcare providers engaging with patient records and streamlined appointment management tools.
 
-### 3.3.3 Variability Mechanism
+### 3.4.3 Variability Mechanism
 
 The Doctor Perspective View incorporates a dynamic availability management mechanism, leveraging Prisma's 'upsert' API to efficiently handle updates and creations of doctor availability. This mechanism allows for the seamless modification of availability records tied to a doctor's account. When a doctor's availability needs to be updated, the system uses the 'upsert' functionality to check if the record exists. If it does, the record is updated with the new availability information; if not, a new availability record is created. A key constraint is that the doctor's account must exist, ensuring the availability data is correctly linked. This approach provides a flexible and adaptive solution for managing doctor availability within the Doctor Perspective View, facilitating real-time updates and ensuring accurate representation of the dynamic schedules of healthcare providers. The integration of Prisma with Next.js further enhances the efficiency of database interactions, contributing to a seamless and responsive user experience for healthcare providers.
 
-### 3.3.4 State Diagram
+### 3.4.4 State Diagram
 
 ![Medical Professional State Machine Diagram](https://github.com/uvic-teach/project-m1-team10/blob/main/Milestone-3/State-Machine-Diagrams/Med-Prof-State-Machine.drawio.png)
 
