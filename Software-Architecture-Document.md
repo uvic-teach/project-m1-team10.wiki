@@ -38,9 +38,9 @@ The primary purpose of this Software Architecture Document (SAD) is to provide a
 ## 1.2 How the SAD is Organized
 The SAD is organized into the following sections:
 
-* Documentation Roadmap: This initial section outlines the purpose and scope of the SAD. It serves as a guide for readers, providing them with an overview of the document's contents and organization.
+* Documentation Roadmap: The Documentation Roadmap is a section that outlines the purpose, scope and structure of the component, providing an overview of the system. This initial section outlines the purpose and scope of the SAD. It serves as a guide for readers, providing them with an overview of the document's contents and organization.
 
-* Architecture Background: This section describes the problem and solution background which drove the development of the software architecture. It defines the driving constraints and factors which shaped the design choices for the architecture.
+* Architecture Background: This section describes the problem and solution background which drove the development of the software architecture. It also explicitly outlines the constraints and factors that influence the architectural design decision of our system.
 
 * Views: This section provides distinct viewpoints of the various components within the system. The Profile View, Appointments View, and Doctor Perspective View, document and describe the architectural background, variability mechanisms, and state diagrams of each component.
 
