@@ -164,7 +164,7 @@ The link between the Appointment and Doctor Perspective Views is essential. Thro
 | Vercel | A frontend cloud that provides the infrastructure to build a web application |
 | Django | A high-level Python web framework for development |
 | Next.js | A React web framework for development |
-| Prisma | |
+| Prisma |A Server Library for database access for developers |
 | PostgreSQL | A type of SQL database |
 | Render | |
 | Railway | |
