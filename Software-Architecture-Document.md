@@ -66,6 +66,8 @@ In the Software Architecture Document, each individual view is documented using 
 The healthcare industry in Canada faces a challenge with the lack of a unified Electronic Health Record (EHR) system, prompting the need for a solution that combines common healthcare tasks into a cohesive platform. This proposed EHR system focuses on providing a streamlined system accessible to patients with a valid Canadian Personal Health Number (PHN) or medical professionals. Once logged in, users are able to view the availability of medical professionals available to them, book or manage upcoming appointments, or see their appointment history. Medical professionals are also able to update their availability, view and edit patient information, or refer patients to other medical professionals.
 
 ## 2.2 Solution Background
+Aims to tackle the challenge of the absence of a unified platform. Patients can easily view available medical professionals, manage appointments while medical professionals can modify patient information, update schedule and refer patients to other doctors as needed. This solution brings a more integrated efficient healthcare system in Canada or even worldwide.
+
 # 3  Views 
 
 In software architecture, a "View" refers to a representation of a system that focuses on specific concerns or perspectives. Views are created to address the diverse needs and interests of stakeholders by providing a way to understand and analyze different aspects of the system's architecture.
