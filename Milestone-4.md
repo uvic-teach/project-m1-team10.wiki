@@ -42,6 +42,7 @@ In the case of the developers and software architects, a persuasive justificatio
 Any concerns or flaws arising from the questions should be considered highly significant and be addressed with clarification by the stakeholders and subsequent changes to the SAD.
 
 ### 5. Advice
+N/A
 
 
 ## Final System Implementation
