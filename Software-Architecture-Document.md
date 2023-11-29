@@ -86,7 +86,7 @@ Now, let's consider three specific viewpoints:
 ## 3.2  Profile View
 ### 3.2.1 View Description 
 
-The Profile View in software architecture offers a focused perspective on the user profile management within a system. Tailored to address concerns of system administrators, user experience designers, and security personnel, this view provides a visual or documented representation of user attributes, roles, and access privileges. It encompasses crucial components such as user characteristics, assigned roles, and specific permissions, aiding in security planning, user experience design, and administrative configuration. The Profile View ensures that the system aligns with diverse user needs, promotes effective communication among stakeholders, and plays a vital role in security implementation and user interface design.
+The Profile View in software architecture offers a focused perspective on the user profile management within a system. Tailored to address concerns of system administrators, user experience designers, and security personnel, this view provides a visual or documented representation of user attributes, roles, and access privileges. It encompasses crucial components such as user characteristics, assigned roles, and specific permissions, aiding in security planning, user experience design, and administrative configuration. The Profile View ensures that the system aligns with diverse user needs, promotes effective communication among stakeholders, and plays a vital role in security implementation and user interface design. By presenting a clear, comprehensive overview of user profiles, it is faster for users to update and follow the system.
 
 ### 3.2.2 Architecture Background
 
