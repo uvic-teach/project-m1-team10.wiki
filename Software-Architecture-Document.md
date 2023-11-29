@@ -171,6 +171,6 @@ The link between the Appointment and Doctor Perspective Views is essential. Thro
 | Next.js | A React web framework for development |
 | Prisma |A Server Library for database access for developers |
 | PostgreSQL | A type of SQL database |
-| Render | |
-| Railway | |
+| Render | Cloud application hosting service for developers |
+| Railway | Cloud Application to build, deploy, and monitor applications|
 
