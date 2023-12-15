@@ -109,7 +109,7 @@ I guess the video might go here
 
 | Name | Contributions |
 |----- | ------------- |
-| Jack Klobchar| |
+| Jack Klobchar| Created login functionality for users, appointments interface for users |
 | Sydney Macdonald | Coded login functionality for doctors, wrote Architecture Documentation review results |
 | Saxon Forster| |
 |Tyler Le |  |
