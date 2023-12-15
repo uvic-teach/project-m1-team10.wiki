@@ -112,8 +112,8 @@ Watch a [demo](https://www.youtube.com/watch?v=E9zOyw9fvbA) of the health record
 |----- | ------------- |
 | Jack Klobchar| Created login functionality for users, appointments interface for users |
 | Sydney Macdonald | Coded login functionality for doctors, wrote Architecture Documentation review results |
-| Saxon Forster| |
-|Tyler Le |  |
-| Oluwatoni David |  |
-| Noah Araki |  |
+| Saxon Forster| Software architecture package, review |
+|Tyler Le | Software architecture package, review |
+| Oluwatoni David | Created health history section of ui, doctor availability  |
+| Noah Araki | Software architecture package, review |
  
