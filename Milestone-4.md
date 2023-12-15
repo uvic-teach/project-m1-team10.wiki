@@ -103,6 +103,7 @@ Both teams could identify open, partially resolved, or unresolved issues in thei
 The differences in the answers from each team could be due to the fact that each team wrote their documentation packages with different audiences in mind. This resulted in the major difference of the EcoPower team not answering all questions directed at Developers. 
 
 ## Final System Implementation
+The final sprint full implementation of appointment booking for patient and doctors, health history, patient lookup, and doctor availability.
 Watch a [demo](https://www.youtube.com/watch?v=E9zOyw9fvbA) of the health record system 
 
 ## Contribution Summary
