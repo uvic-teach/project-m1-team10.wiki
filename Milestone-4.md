@@ -6,7 +6,7 @@ Refer to the [Software Architecture Document Wiki](https://github.com/uvic-teach
 ### 1. Question Set Name: Supporting Development
 
 ### 2. Purpose
-The purpose of this question set is to get support and feedback on the current state of the Software Architecture Document (SAD), and why or how it can be improved in the context of supporting the development of the system it describes.
+The purpose of this question set is to get support and feedback on the current state of the Software Architecture Document (SAD), and why or how it can be improved in the context of supporting the development of the system it describes.The goal is to improve its effectiveness in supporting the development of the described system.
 
 ### 3. Stakeholders and Concerns
 Everyone who is a partner in the architecture of the software system should be up to date with its contents.
