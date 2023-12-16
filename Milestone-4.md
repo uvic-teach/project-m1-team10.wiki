@@ -79,6 +79,7 @@ N/A
 3. They noted enough time was not given so no 
 4. N/A 
 5. No, the description is not ambiguous 
+6. No
 
 **Respondents:** Developers
 
