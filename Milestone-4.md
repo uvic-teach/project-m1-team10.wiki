@@ -22,6 +22,7 @@ The developers are concerned that the SAD has enough detail to allow them to bas
 3. Are there enough different views of description to allow the development of the system?
 4. How are you able to tell if the view that requires development has enough description?
 5. Are there any grey areas in the description that will cause uncertainties in decision blocks of the development?
+6. Are there any specific challenges or ambiguities in the description of dependencies between units that might impact the overall clarity and decision-making during the development process?
 
 
 **Respondents:** Developers
